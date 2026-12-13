@@ -1,27 +1,49 @@
 # Priority Lock and Security
 
-> Scheduled locksmith and door hardware company in Tampa, Florida, founded June 2021, owner operated, insured. Most work is in and around Ybor City, about 30 minutes in any direction. Text 813-421-4787, email steven@prioritylocks.com, or call and leave a voicemail, Monday to Friday, 8 AM to 5 PM. There is no request form; the only form on the site is the realtor sign up. A real person texts back a ballpark within minutes during business hours.
+> Mobile locksmith and door company in Tampa, Florida, for homes, businesses and buildings: new keys (rekeys), locks and smart locks, door closers, exit door push bars, door hinges, key fobs, card readers and intercoms. By appointment, Monday to Friday, 8 AM to 5 PM. Reach us by text or voicemail at (813) 421-4787, or email steven@prioritylocks.com.
 
-## Prices (updated November 2026)
-- Homes: $125 the first hour, trip included, then $100 an hour, billed in quarter hours.
-- Businesses: $125 an hour, trip in the first hour.
-- Remote support: from $50 an hour. Key copies: $3 each.
-- Parts priced on the quote before work starts. Estimates are free. Deposits only when parts are over $500.
-- Typical: a home rekey of up to about 4 locks usually fits in the first hour ($125); 5 to 8 locks about 1 to 1.5 hours ($125 to $175).
+## Key facts
+- Business: Priority Lock and Security LLC, a mobile locksmith and door company in Tampa, Florida
+- Owner: Steve, a locksmith since 2011; company founded June 2021; owner operated; insured
+- Hours: Monday to Friday, 8 AM to 5 PM, by appointment. We come to the home or building
+- Reach us: text or voicemail (813) 421-4787, or email steven@prioritylocks.com. Text and email work best; a photo of the door helps
+- Price: we give an idea of the price after hearing about the job, before anything is scheduled
+- Who we work for: homes, condos and rentals; offices, storefronts, restaurants and apartment buildings; property managers and building owners
+- Where: Tampa and about 30 minutes around downtown, Ybor City first. Ybor City, Downtown Tampa, Channel District, Tampa Heights, Seminole Heights, Hyde Park, South Tampa, West Tampa, Westshore, Davis Islands, Harbour Island; and Temple Terrace, Town 'N' Country, Carrollwood, Citrus Park, Brandon, Riverview, Lutz
+- Systems: UniFi Access, ButterflyMX video intercoms, CDVI Atrium
+- Reviews: 5.0 from 21 reviews on Angi (HomeAdvisor): https://www.homeadvisor.com/rated.PriorityLockandSecurity.116874432.html
+- Billing: businesses get an invoice by email; certificate of insurance and W-9 on request
+
+- [Request service](https://prioritylocks.com/#request): home or business, what you need, then send it as a text or an email
 
 ## Services
-- [Rekey a house](https://prioritylocks.com/services#rekey): old keys stop working; about 10 to 15 minutes a lock.
-- [Lock and deadbolt replacement](https://prioritylocks.com/services#locks): about 20 to 45 minutes a door, plus the lock.
-- [Door adjustment and hinges](https://prioritylocks.com/services#doors): about 30 to 60 minutes a door; no frame work.
-- [Door closers](https://prioritylocks.com/services#closers): adjust 15 to 30 minutes; replace 1 to 2 hours plus the closer.
-- [Panic bars and exit hardware](https://prioritylocks.com/services#exit): install about 2 to 3 hours plus the device.
-- [Storefront door hardware](https://prioritylocks.com/services#storefront): about 30 to 60 minutes.
-- [Commercial rekeys and tenant turnover](https://prioritylocks.com/services#turnover): about 15 minutes a lock; one price by door count.
-- [Master key systems and key control](https://prioritylocks.com/services#master): free design visit, then about 15 to 20 minutes a door.
-- [Pricing](https://prioritylocks.com/pricing)
+- [All services](https://prioritylocks.com/services)
+- [New keys for your locks (rekeying)](https://prioritylocks.com/rekeying): New keys, old keys stop working
+- [Lock repair and new locks](https://prioritylocks.com/locks): Fix, replace or put in door locks
+- [Door closer repair and replacement](https://prioritylocks.com/door-closers): Doors that slam, drift or will not close
+- [Exit door push bar repair (panic bars)](https://prioritylocks.com/panic-bars): Push bars that stick or will not latch
+- [Door hinge repair and door adjustment](https://prioritylocks.com/hinges): Sagging, sticking and squeaking doors
+- [Key fobs, card readers and intercoms](https://prioritylocks.com/access-control): Fobs, card readers, keypads and intercoms
 
-## Who we serve
-Homeowners and new home buyers, renters and landlords, property managers, building owners and investors, restaurants, shops, offices, churches, schools, clinics, warehouses and HOAs.
+## Door problems, explained
+- [All door problems](https://prioritylocks.com/help)
+- [Why will my door not latch or close all the way?](https://prioritylocks.com/door-will-not-latch): It stops short, bounces back, or you have to push it shut
+- [Why does my door slam shut?](https://prioritylocks.com/door-slams-shut): Bangs closed, too fast, or leaking oil
+- [Why is my door so hard to open?](https://prioritylocks.com/door-hard-to-open): Takes two hands, or customers struggle with it
+- [Why is my key hard to turn?](https://prioritylocks.com/key-hard-to-turn): You jiggle it, it sticks, or it will not turn
+- [Why will my deadbolt not lock all the way?](https://prioritylocks.com/deadbolt-will-not-lock): It stops halfway, or you have to pull the door tight
+- [I just moved in. Should I change the keys?](https://prioritylocks.com/new-keys-after-moving-in): Old owners, contractors and neighbors may have copies
+- [A tenant moved out. How do I get new keys for the next one?](https://prioritylocks.com/tenant-turnover): For landlords and property managers
+- [Why did a key fob or card stop working?](https://prioritylocks.com/key-fob-not-working): One fob, everyone's fobs, or the door will not unlock
 
-## What we do not do
-Car keys and car lockouts, safes, door frames, after hours or 24 hour emergency calls, access control, cameras or alarms.
+## About
+- [Where we work](https://prioritylocks.com/service-area): Tampa and about 30 minutes around downtown, Ybor City first
+- [Questions and answers](https://prioritylocks.com/faq)
+- [Reviews](https://prioritylocks.com/reviews): 5.0 from 21 reviews on Angi
+- [About us](https://prioritylocks.com/about)
+- [Accessibility](https://prioritylocks.com/accessibility)
+
+## Optional
+- [Everything on this site in one plain-text file](https://prioritylocks.com/llms-full.txt)
+
+Note: pictures on this site marked "Illustration" are made to show the clean work we aim for; they are not photos of our jobs.

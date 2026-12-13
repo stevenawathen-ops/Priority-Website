@@ -1,538 +1,435 @@
-# Priority Lock and Security
+# Priority Lock and Security: everything on prioritylocks.com in plain text
 
-> Priority Lock and Security LLC is a locksmith company in Tampa, Florida, founded in June 2021 and owner operated. Commercial door hardware is the main work, for property managers, building owners and businesses, with most of the work in and around Ybor City; residential rekeys, lock changes and deadbolts for homeowners as well. Insured. No car keys, no car lockouts, no safes. Text 813-421-4787. Monday to Friday, 8 AM to 5 PM.
+Last updated December 2026. Every fact here is also on the web pages it links to.
 
-This file is the whole website in plain text, for AI assistants and anyone who prefers text. Every fact here is also on the pages linked below.
+## Key facts
+- Business: Priority Lock and Security LLC, a mobile locksmith and door company in Tampa, Florida
+- Owner: Steve, a locksmith since 2011; company founded June 2021; owner operated; insured
+- Hours: Monday to Friday, 8 AM to 5 PM, by appointment. We come to the home or building
+- Reach us: text or voicemail (813) 421-4787, or email steven@prioritylocks.com. Text and email work best; a photo of the door helps
+- Price: we give an idea of the price after hearing about the job, before anything is scheduled
+- Who we work for: homes, condos and rentals; offices, storefronts, restaurants and apartment buildings; property managers and building owners
+- Where: Tampa and about 30 minutes around downtown, Ybor City first. Ybor City, Downtown Tampa, Channel District, Tampa Heights, Seminole Heights, Hyde Park, South Tampa, West Tampa, Westshore, Davis Islands, Harbour Island; and Temple Terrace, Town 'N' Country, Carrollwood, Citrus Park, Brandon, Riverview, Lutz
+- Systems: UniFi Access, ButterflyMX video intercoms, CDVI Atrium
+- Reviews: 5.0 from 21 reviews on Angi (HomeAdvisor): https://www.homeadvisor.com/rated.PriorityLockandSecurity.116874432.html
+- Billing: businesses get an invoice by email; certificate of insurance and W-9 on request
 
-## The facts
+## Services
 
-- Legal name: Priority Lock and Security LLC. Public name: Priority Lock and Security (also written Priority Lock & Security, Priority Lock).
-- What: locksmith, commercial first, residential too. Founded June 2021. Owner operated. Insured (general liability; certificate of insurance on request).
-- Text: 813-421-4787 (calls go to voicemail). Email: steven@prioritylocks.com. Website: https://prioritylocks.com/
-- Hours: Monday to Friday, 8 AM to 5 PM. Closed weekends and holidays. No after hours or emergency calls.
-- Where: Tampa, Florida and about thirty minutes around downtown, in Hillsborough County. Ybor City first, then Downtown Tampa, Channel District, Tampa Heights, Seminole Heights, Hyde Park, South Tampa, West Tampa, Westshore, Temple Terrace, Town 'N' Country, Carrollwood, Citrus Park, Brandon, Riverview, Lutz.
-- No public street address: a mobile service that comes to the customer. No walk-in shop.
-- Commercial services: commercial lever locks, mortise locks and deadbolts (grade 1 and grade 2, ADA levers); panic bars and exit devices (rim, mortise, vertical rod) and fire exit door hardware; door closers (adjust, repair, replace); aluminum storefront door hardware (hook bolts, deadlatches, cylinders, pivots, alignment); door hardware repair (hinges, strikes, latches, alignment) and temporary lockup hardware; rekeying and lock changes; tenant turnover rekeys; master key systems and key control; mailbox locks; key cutting for building key systems; ongoing building support for property managers with several properties.
-- Residential services: rekeys, lock changes and deadbolt installation for homes and rentals.
-- Not offered: car keys, car lockouts, safes, gate motors, door and frame replacement, fire door inspection or certification. Not a 24 hour emergency lockout service; business lockouts for existing customers as they come up.
-- Customers: property managers, building owners, office managers, facilities teams; offices, retail and storefronts, restaurants, churches, schools, apartment communities, multi-tenant and mixed-use buildings; homeowners and landlords.
-- Licensing: Florida does not license locksmiths at the state level, and Hillsborough County stopped issuing, monitoring and registering locksmith licenses on July 1, 2025. Priority Lock and Security therefore advertises no license number and is insured instead.
-- Pricing, starting at: remote support as low as $50 an hour (by phone, text or video when a visit is not needed); residential lock work $125 the first hour, the trip included, then $100 an hour; commercial lock work $125 an hour; key copies $3 each. No after hours work. The first hour on site is the visit; labor in quarter hours after that; real hardware quoted as a part; an estimate is a ceiling.
-- How to reach us fastest: text a photo of the door hardware to 813-421-4787 with a sentence about what it is doing. Same day answer during business hours, a price before anyone is scheduled, an estimate that is a ceiling.
+### New keys for your locks (rekeying) in Tampa
+Page: https://prioritylocks.com/rekeying
 
-## Pages
+A rekey changes the small pins inside your lock so a new key works and every old key stops working. Your locks and doors stay the same; only the keys change.
 
-- [Home](https://prioritylocks.com/): who we are, what we do, service area, questions, contact
-- [Commercial locksmith in Tampa](https://prioritylocks.com/commercial-locksmith): the whole commercial service list and who it is for
-- [Commercial locks and levers](https://prioritylocks.com/commercial-locks): lever locks, mortise locks, deadbolts, ADA levers, grade 1 and 2
-- [Panic bars and exit devices](https://prioritylocks.com/panic-bars): exit devices, dogging, fire exit door hardware
-- [Door closers](https://prioritylocks.com/door-closers): slamming, not latching, hard to open, leaking closers
-- [Storefront door hardware](https://prioritylocks.com/storefront-doors): aluminum and glass doors, hook bolts, cylinders, pivots
-- [Rekeys and lock changes](https://prioritylocks.com/rekeying): rekey or replace, lost keys, keyed alike, mailbox locks, key cutting
-- [Tenant turnover rekeys](https://prioritylocks.com/tenant-turnover): suites and apartments rekeyed inside the master key system
-- [Master key systems and key control](https://prioritylocks.com/master-key-systems): keying plans, lost master keys, restricted keys
-- [Residential locksmith](https://prioritylocks.com/residential-locksmith): home rekeys, lock changes, deadbolts, landlords
-- [For property managers](https://prioritylocks.com/property-managers): how the account works, turnover, key control, paperwork
-- [Questions and answers](https://prioritylocks.com/faq): the full list of plain answers
-- [About Priority Lock and Security](https://prioritylocks.com/about): founded 2021, owner, insured, what we do and do not do
-- [Tampa service area](https://prioritylocks.com/service-area): every neighborhood and city we serve
+#### When people ask for this
+- You just bought or moved into a home
+- A tenant moved out or a new tenant is moving in
+- You rent and want new keys (tell us what your landlord said)
+- Keys were lost, or someone left and kept a key
+- You bought or took over a building and do not know who has keys
+- You want one key to work all of your doors (when the locks take the same kind of key)
 
-# The pages, in full
+#### New keys or new locks?
+If your locks are in good shape, new keys are the simple way to make the old ones useless. If a lock is worn out or the wrong kind for the door, replacing it makes more sense. Many buildings need some of each, and we look at the locks before recommending either.
 
-## Home
+#### How it works
+Tell us how many locks and where they are. We come to you, change each lock on site, test every one with the new keys, and hand the new keys to you. For buildings we keep a record of which key opens which door, so the next change is quicker.
 
-URL: https://prioritylocks.com/
+#### Between tenants
+For property managers we change unit keys between tenants. Where your building has a manager key that opens every unit, we keep it working when the system allows it.
 
-Priority Lock is like having a force field on your home or office. Priority installs, catalogs and maintains your lock and door hardware with routine visits and industry-leading service. Lever locks, panic bars, door closers, storefront hardware, rekeys and master key systems for property managers and businesses; rekeys and lock changes for homeowners. Text a photo of the door to 813-421-4787.
+#### Questions people ask
+**How long does a rekey take?**
+Most locks take about 10 to 15 minutes each once we are there, so a home is usually done in one short visit. Buildings with many doors are planned ahead.
 
-### Questions and answers
+**Are new keys cheaper than new locks?**
+Usually, yes. Your locks stay on the door and only the small pins inside and the keys change. If a lock is worn out, we will tell you and show you the choices.
 
-**Who does commercial locksmith work in Tampa?** Priority Lock and Security, a locksmith company in Tampa, Florida, founded in June 2021 and owner operated. Commercial door hardware is the main work: lever and mortise locks, panic bars and exit devices, door closers, storefront door hardware, rekeying, tenant turnover and master key systems, for property managers, building owners and businesses in and around Ybor City and greater Tampa. We rekey and change locks for homeowners too.
+**Do I need to be there?**
+Someone needs to let us in and take the new keys. For a building, the manager can meet us or arrange access ahead of time.
 
-**Do you work on houses, or only commercial buildings?** Both. Commercial door hardware is the main work: office suites, storefronts, multi-tenant buildings and apartment communities. We also rekey and change locks for homeowners. We do not do car keys, car lockouts or safes, and we will point you to somebody good who does.
 
-**Why is my door slamming shut?** The closer's speed valves have drifted, the closer is leaking fluid, or the closer is the wrong size for the door. Tampa heat thins closer fluid on sun-facing doors. Most slamming doors can be adjusted. A closer that is leaking oil has to be replaced, because once the seals are gone it cannot be refilled.
+### Lock repair and new locks in Tampa
+Page: https://prioritylocks.com/locks
 
-**My panic bar won't latch on a fire exit. Is that urgent?** Yes. An exit device that does not latch leaves the opening unsecured, and on a fire-rated door it is a life safety issue, not a convenience issue. Send a photo of the device and the strike and we will tell you what it takes.
+Deadbolts, door handles, knobs, smart locks and heavy-duty commercial locks for homes and businesses across Tampa: fixed, replaced or put in, and set so one key works the doors you choose.
 
-**Should I rekey when a tenant moves out or when I take over a building?** Yes, and it is the standard recommendation. You cannot know how many copies of the old keys exist, and a rekey makes every one of them useless for far less than replacing hardware. In a master keyed building the rekey should go through the locksmith who keeps the building's key records, so the suite stays on the master.
+#### What we work on
+- Deadbolts, knobs and door handles on homes, condos and rentals
+- Smart locks and keypad deadbolts for homes
+- Heavy-duty door locks on offices, apartment buildings and storefronts
+- Glass storefront door locks and the push or pull handles on them
+- Mailbox, cabinet, desk and gate locks
 
-**Does a locksmith in Hillsborough County need a license?** Florida does not license locksmiths at the state level, and Hillsborough County stopped issuing and monitoring its locksmith licenses on July 1, 2025, after the state preempted local occupational licensing. Any company still advertising a county locksmith license number is citing a program that no longer runs. What is worth asking a vendor for instead is a certificate of insurance and references from buildings like yours. Priority Lock and Security is insured.
+#### Common problems
+- A key that sticks, is hard to turn, or broke off in the lock
+- The part your key goes into spins, or the lock turns but will not lock
+- A handle that droops, or a lock that has simply worn out
+- A lock too light-duty for a busy business door
 
-**What hours are you open, and how fast can you get here?** Monday to Friday, 8 AM to 5 PM. Text a photo of the hardware to 813-421-4787 with a sentence about what it is doing, and you get a real answer and a schedule the same day during business hours. We are closed weekends and holidays and do not take after hours work.
+#### Fix or replace?
+Most locks can be fixed on site: cleaned, adjusted, tightened or given new inner parts. When a lock is worn out, or the wrong kind for the door, we tell you plainly and show you the choices before any work starts.
 
+#### Homes and businesses
+For homes we fix and put in locks on front doors, back doors, sliding doors and garage entries. For businesses we handle heavy-duty locks and keep a record of each building's doors and keys.
 
-## Commercial locksmith in Tampa and Ybor City
+#### Questions people ask
+**Can you put in a smart lock I already bought?**
+Yes. Tell us the brand and model, and send a photo of the door edge so we can check it fits before the visit.
 
-URL: https://prioritylocks.com/commercial-locksmith
+**My key broke off in the lock. Can you fix it?**
+Yes. We take the broken piece out, check the lock for damage, and cut you a new key or fix the lock if it needs it.
 
-Priority Lock and Security works on the door hardware that commercial buildings run on: lever locks, mortise locks, panic bars and exit devices, door closers, aluminum storefront hardware, rekeying and master key systems. Offices, retail, restaurants, churches, schools, apartment and mixed-use buildings across Tampa.
+**Do you put in heavy-duty locks for businesses?**
+Yes. Busy business doors need commercial locks built for many uses a day. We match the lock to the door and how it is used.
 
-### Who does commercial locksmith work in Tampa?
 
-Priority Lock and Security does, and it is the main thing we do. We are a locksmith company in Tampa, Florida, founded in June 2021 and owner operated, and most of our work is on commercial and multi-tenant buildings in and around Ybor City, downtown Tampa and the neighborhoods within about thirty minutes of downtown. Property managers, building owners, office managers and facilities teams text us for the doors that stopped working right and for the keys that nobody has under control.
+### Door closer repair and replacement in Tampa
+Page: https://prioritylocks.com/door-closers
 
-We are insured. Florida does not license locksmiths at the state level, and Hillsborough County stopped issuing and monitoring its locksmith licenses on July 1, 2025, so we do not advertise a license number. What a building owner can ask us for is a certificate of insurance and references from buildings like theirs.
+A door that slams, never quite latches, or takes two hands to open usually has a problem with the closer, the arm at the top of the door. We adjust, repair and replace closers across Tampa.
 
-### What we work on
+#### Common problems
+- The door slams shut
+- The door will not close and latch on its own
+- Oil on the closer or running down the door
+- The door is too hard to open
+- The arm is loose, bent or hanging
 
-  - Commercial lever locks, mortise locks and deadbolts : repair, rekey and replacement, grade 1 and grade 2 hardware, ADA lever hardware on suite entries, office doors and interior passages.
+#### Why a door slams
+A closer is a spring that shuts the door and a sealed oil chamber that slows it down. Small valves inside set the speed: one for the swing and one for the last few inches before it latches. If a valve is open too far, we reset it. If the closer has leaked its oil, no adjustment will hold and it needs to be replaced. Hot sun on a door makes this worse.
 
-  - Panic bars and exit devices : rim, mortise and vertical rod devices on storefronts and fire exits, adjusted or replaced so the door latches every time and opens with one push.
+#### Door first, closer second
+When a door will not latch, the cause is often the door itself: hinges that sag, the metal plate on the frame out of line, tight weatherstripping, or air pressure in the building. We check the door before we touch the closer, because a stronger closer on a door that rubs only makes it harder to open.
 
-  - Door closers : doors that slam, will not close, will not latch or are hard to open. Adjustment, repair and replacement, sized to the door.
+#### Businesses and homes
+We work on door closers on offices, storefronts, restaurants and apartment buildings, and on homes and condos.
 
-  - Aluminum storefront door hardware : hook bolts and deadlatches, cylinders, pivots, closers and alignment on glass storefront doors.
+#### Matched to the door
+When we replace a closer we match it to the size and weight of the door, inside or outside, and how many people use it. A closer that is too weak will not latch the door; one that is too strong makes the door hard to open.
 
-  - Rekeys and lock changes : staff changes, lost keys, new ownership, and mailbox locks in multi-tenant buildings. Keys cut for your building's key system.
+#### Questions people ask
+**Why is there oil on my door closer?**
+The seal inside has failed. Once a closer leaks oil it cannot control the door anymore, and it usually needs to be replaced.
 
-  - Tenant turnover : suites, apartments and offices rekeyed inside your existing key system when a tenant leaves.
+**Can a door closer be adjusted instead of replaced?**
+Often, yes. If the closer is not leaking and is the right size for the door, adjusting its speed and latch setting is usually the whole fix.
 
-  - Master key systems and key control : keying plans for multi-tenant buildings and office complexes, with the records kept.
+**Do you fix closers on storefront and restaurant doors?**
+Yes. We work on closers at the top of the door and on the ones hidden in the floor under glass storefront doors.
 
-  - Door hardware repair : hinges, strikes, latches and alignment on hollow metal and aluminum doors that stopped shutting right, and temporary lockup hardware to secure an opening until the permanent fix.
 
-  - Ongoing building support : one number for managers and facilities teams handling doors across several properties. Bids and scheduled work welcome.
+### Exit door push bar repair (panic bars) in Tampa
+Page: https://prioritylocks.com/panic-bars
 
-### Who we work for
+We fix and replace exit door push bars (also called panic bars) on back doors, fire exits and storefront doors at Tampa offices, restaurants, stores and apartment buildings. We check the closer, the metal plate on the frame and how the door hangs on the same visit.
 
-Property managers and building owners are the core of the work: older multi-tenant buildings in Ybor City, office buildings downtown, storefronts, restaurants, churches, schools and apartment communities. What a manager needs from a locksmith is mostly not about locks. It is somebody who answers, shows up when they said they would, tells you what they found in plain words, and keeps a record of your doors and keys so the next request does not start from zero. That is how we run every account.
+#### Common problems
+- The bar will not latch, so the door swings free
+- The bar sticks, drags or has to be hit hard
+- The bar is loose or shifting on the door
+- On double doors, the top or bottom rod does not catch
+- Someone set the bar so it stays pushed in, and the door will not lock
 
-We also rekey and change locks for homeowners. See residential locksmith . We do not do car keys, car lockouts or safes, and we will point you to somebody good who does.
+#### Why a push bar will not latch
+It is usually the door hanging low, the metal plate on the frame out of place, or a bar that was set to stay pushed in. If the door has sagged, the latch hits the plate instead of landing behind it. On double doors, a rod out of adjustment keeps the top or bottom from catching. A weak closer can also leave the door resting against the latch. We check all of these and fix the door before we blame the bar.
 
-### How a job starts
+#### A quick check you can do
+- Push the bar once with one hand from inside: the door should open every time
+- Let the door close on its own: the latch should catch, and if the outside is meant to be locked, the door should not pull open
+- On double doors, check both doors and both rods
+- If any step fails, send us a photo of the bar and the edge of the door
 
-Text a photo of the door hardware to 813-421-4787 with a sentence about what it is doing: it slams, it will not latch, the key will not turn, the bar sticks. A photo usually lets us identify the lock or closer and bring the right parts on the first visit. You get an answer the same day during business hours, then a price and a time. When the work is done you get a plain description of what we found and what we did.
+#### Why it matters
+An exit door has to open with one push, every time. A fire-rated door also has to close and latch on its own, so it should never be propped open or have its bar set to stay pushed in.
 
-### Questions and answers
+#### Questions people ask
+**Is a push bar the same as a panic bar?**
+Yes. Push bar, panic bar, crash bar and exit device all mean the bar you push to get out through an exit door.
 
-**What is a commercial locksmith?** A commercial locksmith works on the door hardware of businesses and multi-tenant buildings rather than houses and cars: commercial grade lever and mortise locks, panic bars and exit devices, door closers, aluminum storefront door hardware, rekeying, tenant turnover lock changes and master key systems. The hardware is heavier, it is rated by ANSI/BHMA grade, it has to meet code on exit doors, and the key systems are planned so one manager can control access across many doors. Priority Lock and Security does this work across Tampa and Ybor City.
+**Can people come in from outside with a key?**
+Yes. Most push bars can have an outside handle with a key, or a pull, so staff can come in while the door stays an exit.
 
-**Do you serve Ybor City?** Yes. Most of our work is in and around Ybor City, plus downtown Tampa, the Channel District, Tampa Heights, Seminole Heights, Hyde Park, South Tampa, West Tampa, Westshore, Temple Terrace, Town 'N' Country, Carrollwood, Citrus Park, Brandon, Riverview and Lutz. If your building is a little outside that and you manage other properties inside it, ask.
+**Can the bar be set so the door stays unlocked during the day?**
+Many push bars can, with a small key. Bars on fire-rated doors are not allowed to be set this way. Send us a photo and we will tell you which kind you have.
 
-**Are you licensed and insured?** Insured, yes: Priority Lock and Security carries general liability insurance and can provide a certificate of insurance to a property manager or owner. Licensed, no, and neither is anyone else: Florida does not license locksmiths at the state level, and Hillsborough County stopped issuing, monitoring and registering its locksmith licenses on July 1, 2025, after the state preempted local occupational licensing. Any company still advertising a county locksmith license number is citing a program that no longer runs.
 
-**Do you work on houses too?** Yes. Commercial door hardware is the main work, and we also rekey and change locks for homeowners in the Tampa area: rekeys, lock changes and deadbolts. We do not do car keys, car lockouts or safes.
+### Door hinge repair and door adjustment in Tampa
+Page: https://prioritylocks.com/hinges
 
-**How fast can you get here?** Text a photo of the hardware to 813-421-4787 with a sentence about what it is doing and you get a real answer and a schedule the same day during business hours, Monday to Friday, 8 AM to 5 PM. We are a scheduled service company rather than a 24 hour emergency line, and we are closed weekends and holidays.
+If a door sags, drags, sticks, or has to be lifted before it will lock, the hinges are often the cause. We tighten, adjust and replace hinges so the door you already have swings and latches the way it should.
 
-**What do you charge?** Commercial lock work starts at $125 an hour, and the first hour on site is the visit. Remote support, when a problem can be settled by phone, text or video, is as low as $50 an hour. We do not take after hours work. Labor is billed in quarter hours after the first hour, and real hardware, such as a lock, a closer or an exit device, is quoted as a part. Text a photo of the door to 813-421-4787 and you get a price before anyone is scheduled.
+#### Common problems
+- The door sags and rubs the frame or the floor
+- The deadbolt only goes in halfway, or you have to pull the door tight to lock it
+- Hinge screws are stripped or pulling out
+- Hinges squeak, are worn or are bent
+- An apartment front door no longer closes by itself
 
+#### What we do
+- Tighten hinges and set long screws into the wall framing
+- Put thin spacers behind the hinges so the door sits straight again
+- Replace worn hinges
+- Put heavy-duty hinges on busy business doors
+- Put full-length hinges on doors that get a lot of use
+- Put in spring hinges where a door needs to close on its own
 
-## Commercial lock repair and replacement in Tampa
+#### Why it matters
+A sagging door strains the lock, the closer and the frame. Many lock and latch problems are really hinge problems, and fixing the hinge is often the whole fix. Loose screws and wood that swells in Florida humidity are common causes.
 
-URL: https://prioritylocks.com/commercial-locks
+#### Questions people ask
+**Why does my door sag?**
+Doors are heavy, and the top hinge carries most of the weight. Short screws, worn hinges and wood that swells in Florida humidity let the door drop over time.
 
-Lever locks that sag or spin, mortise locks that jam, keys that stick, deadbolts that stop short. Priority Lock and Security repairs, rekeys and replaces the locks on commercial doors across Tampa, with grade 1 and grade 2 hardware matched to the door's traffic.
+**Do I need new hinges or just longer screws?**
+Often just longer screws in the top hinge, set into the wall framing. Worn or bent hinges get replaced.
 
-### What we do with commercial locks
+**Can a door close by itself without a closer?**
+Yes. Spring hinges pull a door shut on their own. They suit many apartment and home doors.
 
-We install, repair, rekey and replace the locks on suite entries, office doors, interior passages, restrooms, storage rooms and back doors: cylindrical lever locks, mortise locks, commercial deadbolts and ADA lever hardware. The hardware is chosen by grade for the door it goes on. ANSI/BHMA grade 1 is the heaviest duty commercial rating and belongs on main entries, common area doors, stairwells and back doors that get hit with carts. Grade 2 is a sound choice for suite entries and interior doors with normal traffic. Grade 3 is residential hardware and does not belong on a commercial door. Most of the failed levers we see on busy doors are the wrong grade for the door, not defective locks.
 
-### Lever locks: loose, drooping or spinning
+### Key fobs, card readers and intercoms in Tampa
+Page: https://prioritylocks.com/access-control
 
-A loose lever usually means the through bolts that clamp the lock through the door have backed out with daily use. Caught early, the lock comes apart, gets checked and goes back on properly tightened. A drooping lever is a worn return spring, often a light duty lock on a busy door. Left alone, the lock shifts in the door, the latch stops lining up, internal parts wear, and eventually the lever spins free or comes off in somebody's hand. At that point replacement with the correct grade is the better repair, and we can keep the new lock on your existing key.
+We install and look after key fob and card entry (access control) for Tampa buildings: adding or removing fobs, new readers and keypads, doors that will not buzz open, video intercoms and elevator access.
 
-### Mortise locks in older buildings
+#### What people ask us for
+- More fobs or cards, or adding and removing people
+- A door that will not unlock, or will not lock again
+- New readers or keypads on doors, gates and elevators
+- A video intercom that is down or needs changes
+- Remote help for building managers
 
-A mortise lock is a heavy lock body that sits in a pocket cut into the edge of the door, with the lever, the cylinder and often a deadbolt all working through one case. They are common in the older buildings of Ybor City and downtown Tampa, and most can be repaired: the case opens, gets cleaned and rebuilt with new springs and parts, and the cylinder threads out separately, so rekeying does not disturb the lock body. When a mortise lock is past repair, the replacement has to match the pocket in the door and the existing trim holes, so identifying the lock correctly matters before any parts are ordered. A photo of the edge of the door tells us most of it.
+#### Systems we work with
+- UniFi Access readers, hubs and door control
+- ButterflyMX video intercoms
+- CDVI Atrium controllers, readers and fobs
 
-### Keys that stick or will not turn
+#### What we put in
+- Electric door locks
+- Exit buttons and motion sensors that let people out
+- Sensors that report when a door is left open
+- Readers, keypads and the boxes that run them
 
-Try the key with the door open. If it turns freely, the lock is fine and the door is out of alignment, so the bolt or latch is rubbing the strike. If it is still stiff with the door open, the problem is the key or the cylinder. Keys that are copies of copies drift out of spec, and a fresh key cut from the original code often fixes it. Cylinders also wear and collect grit, especially on exterior doors. Do not spray oil into the keyway; it holds dirt and makes things worse. A key that is getting harder to turn is a key that will eventually break off in the lock.
+#### Keys and fobs together
+Most buildings use both: readers on the main doors and keys on the rest. We handle both, so the locks, the closers and the electronic entry all work together. We keep a record of each building's doors, readers and users.
 
-### Deadbolts and strikes
+#### Questions people ask
+**Can you add or remove fobs without coming out?**
+On many systems we look after, yes. Send us the names and the building, and we make the change.
 
-A deadbolt is only locked when the bolt is thrown all the way out. A bolt that stops halfway into the frame has almost nothing holding it and can be forced. If your key stops short or grinds, or you have to pull the door toward you to turn it, the frame or the strike needs correcting, not the lock. We fix the strike, the alignment and the hardware in one visit, and we replace worn commercial deadbolts with the right grade for the door.
+**Do you work on systems someone else put in?**
+Often, yes, especially UniFi Access, ButterflyMX and CDVI. Send a photo of the reader and, if you can, the panel that runs it.
 
-### ADA lever hardware
+**I live in the building. Can I get a new fob from you?**
+Fobs are given out by your building management. Ask them first; they can have us add yours.
 
-Lever handles that operate with a closed fist, without tight grasping or twisting, are what accessibility rules expect on doors the public uses. We replace knobs and worn levers with ADA lever hardware and set the door's closer so it opens with reasonable force.
 
-### Questions and answers
+## Door problems, explained
 
-**What is the difference between grade 1 and grade 2 hardware?** Grade 1 is the heaviest duty commercial rating and grade 2 is a step below it, built for lighter commercial use. The grades come from ANSI/BHMA standards, which test locks for how many open and close cycles they survive, how much force and abuse they take, and how the finish holds up. Grade 1 belongs on doors with heavy traffic or rough treatment; grade 2 suits suite entries and interior doors with normal traffic. Grade 3 is residential hardware and does not belong on a commercial door.
+### Why will my door not latch or close all the way?
+Page: https://prioritylocks.com/door-will-not-latch
 
-**Why is my door lever loose, drooping or wobbly?** A loose lever means the mounting screws that clamp the lock through the door have backed out. A drooping lever means the spring that holds the lever level has worn out or broken. Caught early, the lock can be taken apart and properly tightened; a sagging lever is usually a worn spring in a light duty lock on a busy door, and replacement with the correct grade is the better repair.
+A door that stops an inch short, bounces back, or has to be pushed shut is one of the most common door problems. It is almost always one of four things, and most are quick to fix.
 
-**Can a mortise lock be repaired, or does it have to be replaced?** Most mortise locks can be repaired. They are built to be serviced: the case can be opened, cleaned and rebuilt with new springs and parts, and the cylinder comes out separately for rekeying. When one is past repair, the replacement has to match the pocket in the door and the existing trim holes, so the lock has to be identified correctly before parts are ordered.
+#### What is usually going on
+- The door closer is set too slow or too weak for the last few inches
+- The door has sagged, so the latch hits the metal plate on the frame instead of dropping in
+- The plate on the frame is out of line, or its hole is too small
+- Weatherstripping is too tight, or air pressure in the building pushes back on the door
 
-**Can you put the new lock on my existing key?** Usually, yes. If the new lock uses the same keyway as the rest of the building, we pin it to your existing key or to your master key system. If the building has a mix of lock brands, some cylinders may need to be swapped so everything accepts one key.
+#### What you can check
+- Watch the last few inches: does the door slow down and stop, or hit something?
+- Look at the latch and the plate for fresh scrape marks
+- Check the screws in the top hinge for looseness
+- Open a window or another door: if the door now latches, air pressure is part of it
 
-**Do you work on mailbox locks?** Yes, for multi-tenant buildings: we replace and rekey the tenant compartment locks on privately owned cluster mailboxes at turnover or when keys are lost. The carrier's master lock on the panel belongs to the Postal Service, and only they can service it.
+#### How we fix it
+We check the door first, then the closer. That can mean resetting the closer, tightening or replacing hinges, moving the plate on the frame, or replacing a closer that is worn out or the wrong size.
 
+### Why does my door slam shut?
+Page: https://prioritylocks.com/door-slams-shut
 
-## Panic bar and exit device service in Tampa
+A door with a closer should swing shut smoothly and latch quietly. When it slams, the closer has lost control of the door, and it is wearing out the door, the frame and the lock.
 
-URL: https://prioritylocks.com/panic-bars
+#### What is usually going on
+- A speed setting on the closer is open too far
+- The closer is leaking oil, so nothing slows the door down
+- The closer is too small or too strong for the door
+- The arm is loose or bent, or was put back in the wrong spot
 
-A panic bar that will not latch leaves the opening unsecured, and on a fire-rated door it is a life safety problem. Priority Lock and Security repairs, adjusts and replaces exit devices on storefronts and fire exits across Tampa: rim devices, mortise devices and vertical rod devices, with the closer, strike and door alignment checked in the same visit.
+#### What you can check
+- Look for oil on the closer, the top of the door or the floor
+- Listen for a bang in the last few inches, or a door that speeds up at the end
+- Leave the small screws on the closer alone: turned too far, they can let the oil out and ruin it
 
-### Why won't my panic bar latch?
-
-A panic bar that will not latch is almost always a door alignment problem, a strike problem, or a bar that has been left dogged. If the door has sagged, the latch hits the strike instead of landing behind it. If the strike on the frame is loose or has shifted, the latch has nothing solid to catch. If the bar has been dogged, held in the pushed position with a hex key or a cylinder, the latch stays pulled back on purpose and the door swings free. On doors with vertical rods, a rod out of adjustment keeps the top or bottom latch from catching. A weak or slow door closer can also leave the door resting against the latch without ever seating it. We check all of these in order, because more than one is often involved, and we fix the door before we blame the device.
-
-### Bars that stick, drag or do not pull the latch back
-
-Exit devices take a lot of abuse: carts, shoulders, kicks and years of daily traffic. Springs break, internal linkages wear, end caps get knocked loose, and mounting screws back out so the whole device shifts on the door. On vertical rod devices, bent or misadjusted rods drag and bind. Sometimes the device is fine and the door is warped or out of alignment, which puts pressure on the latch so the bar has to be hit hard to release it. An exit device is life safety hardware. It has to open with one push every time, so a sticking bar gets repaired or replaced, not lived with.
-
-### Dogging: keeping a door unlocked during business hours
-
-Dogging holds the panic bar in and the latch pulled back, so the door works as a push and pull door during business hours. On most devices you push the bar in and turn a hex key, or a regular key on cylinder dogging models, to hold it, then undo it at closing time. If a door keeps turning up unlocked in the morning, check whether somebody left it dogged. One exception: exit devices on fire-rated doors do not have mechanical dogging, because a fire door has to latch every time it closes. If you need that door unlocked during the day, the outside trim is what gets unlocked and the latch still catches. We can tell you which type you have from a photo.
-
-### Fire exit door hardware
-
-We repair and replace the closers, exit devices, latches and locks on fire exit doors so the door closes on its own, latches every time, and opens freely from the inside. Those are the things that fail: a closer that no longer shuts the door, a latch that does not catch, a bar that sticks, a door somebody has propped or wedged open. Replacement hardware on a fire-rated door has to be rated for that use, and we select it accordingly. To be clear about what we do not do: we do not inspect or certify fire door assemblies, and we do not replace doors or frames. We fix the hardware so it functions the way it was meant to.
-
-### New exit devices and storefront exits
-
-We install rim exit devices and mortise exit devices on storefronts, back doors and stairwell doors, with outside trim where the door needs to be opened from outside with a key, and we set the closer so the door latches on its own. Aluminum storefront doors take specific devices and mounting, which is covered on the storefront door hardware page. Where an opening has to be secured tonight and the permanent hardware is days away, we can fit temporary lockup hardware and come back for it at the install.
-
-### Questions and answers
-
-**My panic bar won't latch on a fire exit. Is that urgent?** Yes. An exit device that does not latch leaves the opening unsecured, and on a fire-rated door it is a life safety issue, not a convenience issue. Send a photo of the device and the strike and we will tell you what it takes.
-
-**What is the difference between a rim exit device and a mortise exit device?** A rim device mounts on the surface of the door and latches into a strike on the frame; it is the common choice on single doors and storefronts. A mortise device has a lock body set into the edge of the door, with the bar operating it, and is used on heavier doors and where a mortise pocket already exists. Vertical rod devices latch at the top and bottom of the door instead, which is how pairs of doors without a center post are secured.
-
-**Can you fix the hardware on a fire exit door?** Yes. We repair and replace closers, exit devices, latches and locks on fire exit doors so the door closes on its own, latches every time and opens freely from the inside, using hardware rated for a fire door. We do not inspect or certify fire door assemblies, and we do not replace doors or frames.
-
-**Can a panic bar be locked from the outside?** The bar itself always opens from the inside with one push; that is the point of it. What controls the outside is the trim: a lever or pull with a cylinder that can be locked or left unlocked. We install and rekey exit device trim so the outside behaves the way you need while the inside stays free.
-
-**Why does my exit door not close all the way?** Usually the closer, not the exit device. A closer with its latch speed set too slow or its spring set too light leaves the door resting on the latch, and air pressure from the building's air conditioning can hold an exterior door open. We set or replace the closer and check the hinges, strike and alignment so the door seats and latches on its own.
-
-
-## Door closer repair, adjustment and replacement in Tampa
-
-URL: https://prioritylocks.com/door-closers
-
-A door that slams, a door that never quite latches, a door that takes two hands to open: the closer is usually the reason, and Tampa heat and humidity are hard on closers. Priority Lock and Security adjusts, repairs and replaces door closers on commercial doors across Tampa, matched to the door's size, weight and traffic.
-
-### Why does my door slam?
-
-A door slams when the closer has lost control of its closing speed. A closer is a spring that shuts the door and a sealed hydraulic cylinder that slows it down. Two valves set the speed: one for the main swing and one for the last few inches before the latch. If a valve has been opened too far, the door slams and the valve can be reset. If the closer has leaked its fluid, no adjustment will bring it back and the closer needs to be replaced. Tampa heat thins the fluid in closers on sun-facing doors, and wind or air pressure from the air conditioning can push an exterior door shut hard. A slamming door is hard on the frame, the glass, the hinges and the lock, so it is worth fixing before it breaks something else.
-
-### Why won't my door close and latch on its own?
-
-Usually something is resisting the door in the last few inches, or the closer does not have enough force left to finish the job. The common causes are a closer with its latch speed set too slow or its spring set too light, a latch that is hitting the strike plate instead of dropping into it, sagging hinges or worn pivots that let the door rub the frame, new weatherstripping that is too tight, and air pressure inside the building holding the door open. We check the door first and the closer second, because a stronger closer on a door that is binding only hides the problem and makes the door harder to open. A door that does not latch is an unlocked door, even when the lock is locked.
-
-### Oil on the closer or running down the door
-
-That closer has to be replaced. The oil is the hydraulic fluid that controls the door's speed; once a seal has failed, the door will close faster and faster until it slams, and adjusting the valves will not help for long. When we replace a closer we match it to the door: the size and weight of the door, interior or exterior, how the old closer was mounted, and how much traffic it sees. Sizing matters. A closer that is too light will not latch the door, and one that is too heavy makes the door hard to open. We clean up the oil too, because it stains the door and makes the floor slick.
+#### How we fix it
+If the closer is sound, we reset its speed for the swing and the last few inches. If it is leaking or the wrong size, we replace it with one matched to the door and how many people use it.
 
 ### Why is my door so hard to open?
+Page: https://prioritylocks.com/door-hard-to-open
 
-Most often the closer spring is set stronger than the door needs, or the door itself is binding. Somebody may have turned the spring power up to force a door to latch, which treats the symptom and makes the door heavy for everyone. Other causes are a backcheck setting that starts resisting too early in the swing, hinges or pivots that are worn or dry, a door rubbing the frame or the threshold, and air pressure working against the door. Accessibility rules also limit how much force a door can take to open, so a heavy door is more than an annoyance. We find what is fighting the door, fix that, then set the closer to the lightest setting that still closes and latches the door reliably.
+If a door takes two hands, older customers struggle with it, or kids cannot open it, the closer is usually set too strong or the door is rubbing somewhere.
 
-### Concealed and storefront closers
+#### What is usually going on
+- The closer is set stronger than the door needs, or is too big for it
+- The door rubs the frame or the floor because it has sagged
+- Air pressure in the building pushes against the door
+- A hinge is binding or worn
 
-Aluminum storefront doors often hide the closer in the frame above the door or in the floor. Those closers wear the same way and are replaced with the same care about size and mounting, alongside the pivots that carry the door. See the storefront door hardware page.
+#### Why it matters at a business
+For inside doors at businesses, accessibility rules call for a door that opens with about 5 pounds of push. A door that is hard to open also gets propped, which leaves it unlocked.
 
-### Questions and answers
+#### How we fix it
+We set the closer for the door, free up the hinges, and stop any rubbing. If the closer cannot be set light enough and still latch the door, we replace it with the right size.
 
-**Can a slamming door be adjusted, or does the closer need to be replaced?** Most slamming doors can be adjusted: the closer's speed valves are reset and the spring is checked. A closer that is leaking oil has to be replaced, because once the seals are gone it cannot be refilled and will slam again within days.
+### Why is my key hard to turn?
+Page: https://prioritylocks.com/key-hard-to-turn
 
-**How much force should a commercial door take to open?** Accessibility rules limit the force on interior doors to about five pounds, and exterior doors are expected to open with reasonable force as well. A door that takes a shoulder to open usually has a closer set too strong or a door that is binding, and both are fixable.
+A key that sticks, needs jiggling, or will only turn when you pull the door is a warning sign. Fixed early, it is usually a small job.
 
-**Why does my door close fine in the morning and slam in the afternoon?** Heat. The hydraulic fluid in a closer thins as the door warms in the sun, so a closer that is marginal in the morning loses control by afternoon. A closer in good condition can be set to hold across that range; one that is worn or leaking cannot.
+#### What is usually going on
+- The key is worn, or it is a copy that was cut a little off
+- Dirt and old grease inside the lock
+- The door has shifted, so the bolt drags on the plate in the frame
+- Parts inside the lock are worn out
 
-**Do you replace closers on fire exit doors?** Yes. A fire door has to close and latch on its own every time, so a failed closer on one is a life safety problem. We replace it with a closer rated for the door and set the latch speed so the door seats. See the panic bar and exit device page for the rest of the fire exit hardware.
+#### A simple test
+- Open the door and turn the key. If it turns easily with the door open, the lock is fine and the door is out of line
+- Try the original key if you have it. If it works better, the copy is the problem
+- Skip household oil sprays: they collect dust and make the lock worse over time
 
+#### How we fix it
+We clean and adjust the lock, line the door back up, cut new keys, or replace a lock that is worn out. You get an idea of the price before any work.
 
-## Aluminum storefront door hardware repair in Tampa
+### Why will my deadbolt not lock all the way?
+Page: https://prioritylocks.com/deadbolt-will-not-lock
 
-URL: https://prioritylocks.com/storefront-doors
+If you have to pull or push the door to lock the deadbolt, or the bolt stops halfway, the lock is usually fine. The door and the frame have moved out of line.
 
-Glass storefront doors sag, drag and stop locking as their pivots wear. Priority Lock and Security repairs the hardware on aluminum and glass storefront doors across Tampa: hook bolt and deadlatch locks, key cylinders, pivots, concealed closers, exit devices and door alignment. We repair the hardware; we do not replace doors or frames.
+#### What is usually going on
+- The door has sagged, so the bolt hits the plate on the frame
+- The hole in the frame is not deep enough for the bolt
+- The door has swelled in the humidity
+- Screws in the top hinge are loose or stripped
 
-### Why won't my glass storefront door lock?
+#### What you can check
+- Lock it with the door open. If the bolt goes all the way out, the lock is fine
+- Look at the plate on the frame for scrape marks above or below the hole
+- Check the top hinge screws
 
-On an aluminum and glass storefront door, the usual cause is that the door has sagged and the bolt no longer lines up with its opening in the frame or the other door. Most of these doors use a narrow lock in the door's edge with a hook shaped or swinging bolt that pivots out when you turn the key. When the pivots or hinges wear, the door drops a fraction of an inch and the bolt hits metal. On a pair of doors, the bolt locks into the second door, so that door's top and bottom bolts have to be engaged or the pair will pull open even when locked. Less often, the lock body itself has broken inside. The fix starts with getting the door hanging correctly again, then the lock.
+#### How we fix it
+We set long screws in the top hinge into the wall framing, line up or move the plate on the frame, and deepen the hole if needed. A bolt that only goes halfway leaves the door less secure, so it is worth fixing.
 
-### The key cylinder is loose or spins
+### I just moved in. Should I change the keys?
+Page: https://prioritylocks.com/new-keys-after-moving-in
 
-Fix it soon. The cylinder on a storefront door threads into the lock body and is held by a small set screw in the edge of the door. When that screw backs out, the cylinder loosens, turns with the key and stops operating the bolt. You can end up with a door that will not lock, or one that will not unlock. It is also a security problem, because a loose cylinder can be twisted out of the door by hand. The repair resets the cylinder to the right depth so its cam lines up with the lock, secures the set screw, and checks that the trim ring around the cylinder is tight and not easy to grip with a tool.
+When you move in, you cannot know who still has a key: past owners, contractors, agents, dog walkers, neighbors. New keys make every old key useless, and your locks stay on the door.
 
-### The door drags on the threshold or rubs the frame
+#### What gets changed
+- Front, back and side doors
+- The door from the garage into the house
+- Sliding door locks that take a key
+- Mailbox and gate locks, if they take a key
 
-The door has dropped, and on a storefront door that almost always means worn or loose pivots. Most aluminum glass doors hang on a top pivot and a bottom pivot, sometimes with one in between, instead of hinges. The bottom pivot carries the weight of the door, and with years of traffic it wears, loosens, or its screws pull out of the thin aluminum. The door sags toward the latch side, scrapes the threshold, rubs the frame at the top corner and the lock stops lining up. We adjust or replace the pivots, check the closer, which is often hidden in the frame above the door, and reset the door so it swings clear and locks.
+#### New keys or new locks?
+If the locks work well, new keys are the simple fix. If a lock is worn out, or you want a smart lock or a different look, that is the time to replace it. We can set your locks so one key opens them all, when they take the same kind of key.
 
-### Push bars, pulls and exit devices on storefronts
+#### What to tell us
+- How many locks, and which doors
+- A photo of each lock if you can
+- If you rent, what your landlord said
 
-Storefront exits use rim exit devices or concealed vertical rod devices mounted to the narrow aluminum stile, and those take specific hardware and mounting. We repair and replace them, along with the push and pull handles, the deadlatches on the exit side and the outside cylinders. See panic bars and exit devices .
+### A tenant moved out. How do I get new keys for the next one?
+Page: https://prioritylocks.com/tenant-turnover
 
-### Rekeying storefront cylinders
+Between tenants, the unit keys should change so the last tenant's copies stop working. We do this for landlords and property managers across Tampa, one unit or many.
 
-Storefront locks use a mortise cylinder that threads out of the door, which makes them quick to rekey when a manager or an employee leaves, and easy to bring into a master key system with the rest of the building. Keys are cut on site.
+#### What we do
+- New keys for the unit door, and the mailbox if it takes a key
+- Keep the manager key working where your building uses one
+- Remove the old tenant's fobs and set up the new tenant's, on systems we look after
+- Keep a record of which key opens which door, so the next change is quicker
 
-### Questions and answers
+#### How to send a work order
+Email steven@prioritylocks.com with the building address, the unit numbers, how many keys each new tenant needs, and how we get in. We send an invoice to your company by email.
 
-**Can you fix a storefront door without replacing it?** In most cases, yes. The door itself is usually fine; the pivots, the lock, the cylinder or the closer have worn. We replace the worn hardware and reset the door. We do not replace doors or frames, and if a door is past saving we will say so.
+#### Good to know
+New keys are the simplest way to show a new tenant that no one else has a key to their home.
 
-**What kind of lock is on a glass storefront door?** Most aluminum storefront doors use a narrow stile deadlock with a hook bolt or a swing bolt, operated by a mortise cylinder on the outside and a thumbturn or a second cylinder inside, plus a deadlatch under the push and pull handles on many exits. A photo of the edge of the door tells us which one you have.
+### Why did a key fob or card stop working?
+Page: https://prioritylocks.com/key-fob-not-working
 
-**My double doors pull open even when locked. Why?** On a pair of doors, the lock in the active door bolts into the inactive door, and the inactive door is held only by its own top and bottom flush bolts. If those are not engaged, or their strikes are worn, the pair pulls open. We repair the flush bolts and strikes and realign the pair.
+When a fob stops opening a door, the first question is whether it is one fob or everyone's. That tells you where the problem is.
 
-**Do you work on the closers hidden in storefront door frames?** Yes. Concealed overhead closers and floor closers wear the same way as surface closers, and a failing one lets the door slam or leaves it unlatched. We adjust or replace them along with the pivots that carry the door.
+#### If it is one fob
+- The fob was turned off in the system, by mistake or after a change in the lease
+- The fob is worn or cracked
+- The person was given the wrong access for that door or time of day
 
+#### If it is everyone's
+- The reader or the box that runs it lost power or its connection
+- The electric lock on the door is not letting go
+- The door is out of line, so the lock cannot release under pressure
 
-## Rekeying and lock changes for Tampa businesses
+#### What to do
+If you live or work in the building, tell your building management first: they control who has access. Managers can send us the building and the door, and on many systems we can look remotely before we come out.
 
-URL: https://prioritylocks.com/rekeying
+## Questions and answers
 
-When keys go missing, staff leave, or a building changes hands, the old keys have to stop working. Priority Lock and Security rekeys commercial locks on site across Tampa, changes out worn hardware, keys new locks to your existing system, and cuts the keys you need, counted and recorded.
+**What does "rekey" mean?**
+Rekeying changes the small pins inside your lock so a new key works and every old key stops working. Your locks and doors stay the same; only the keys change. It is the usual fix when you move in, lose a key, or someone leaves and keeps one.
 
-### Rekey or replace?
+**How do I get a price?**
+Tell us what is going on by text, email or voicemail. A photo of the door or lock helps. We will get back to you with an idea of the price before anything is scheduled.
 
-Rekeying means we take the lock cylinder apart and change the pins inside so it works with a new key and the old keys no longer turn. The lock, the lever and the door stay. It is the right call after staff changes, lost keys, a tenant turnover, or buying a building with an unknown key history, as long as the hardware is in good condition. Replacing the lock makes sense when the hardware is worn out, is the wrong grade for the door, or a different kind of lock is needed. We look at the hardware before recommending either one. Many commercial buildings need some of each: most locks rekeyed, a few worn ones replaced.
+**When do you answer messages?**
+We answer messages Monday to Friday, 8 AM to 5 PM. You can send yours any time.
 
-### An employee left and did not return the keys
+**Can I send a photo?**
+Yes, please. Add it to your text or email. A photo of the door, the lock or the bar usually tells us the part and the fix.
 
-Rekey the locks those keys operated. There is no way to know whether a key was copied, so getting a key back does not fully settle it either. Start with a list of which doors that person's key opened. If it was one or two doors, those cylinders get rekeyed and new keys go to the people who need them. If the person carried a master key, the exposure is wider and every lock under that master is affected, which takes a plan and can be done in stages so the building keeps running.
+**What should I put in my message?**
+Your name, what the door or lock is doing, whether it is a home or a business, the area of town or the building address, how many doors or locks, and a photo if you can.
 
-### Buying or taking over a building
+**I rent. Can you still help?**
+Yes. Tell us you rent and what your landlord said. Many leases need the landlord's OK before keys change, and we work with landlords and property managers too.
 
-You cannot know how many copies of the old keys exist, and a rekey makes every one of them useless for far less than replacing hardware. The standard recommendation when you take over a building is to rekey it to a written plan: which doors group together, who gets which key, and one master for you. That plan is a master key system , and it is designed on paper first so it has room to grow.
+**Do you work on homes and businesses?**
+Yes. We work on offices, apartment buildings, storefronts and restaurants, and on homes, condos and rentals.
 
-### Keyed alike, and keys cut for your system
+**Do you work with property managers on more than one building?**
+Yes. We work for property managers, building owners and facilities teams, and we keep a record of each building's doors, locks, keys and readers, so the next request is quicker.
 
-Most of the doors in a business can work on one key, as long as the locks share a keyway or can be fitted with cylinders that do. Before doing it, think about who should open what: one key for everything is convenient for an owner and a problem if the same key is handed to every employee. We cut keys for the buildings we service, to the codes on file, so copies come from one place and get counted.
+**Can I send a work order by email?**
+Yes. Email it to steven@prioritylocks.com with the building address, which doors or units, and a photo if you have one.
 
-### Mailbox locks
+**Can you bill our company?**
+Yes. We send an invoice to your company by email. Put the company name and the email for invoices in your message.
 
-For apartment and office buildings we replace and rekey the tenant compartment locks on privately owned cluster mailboxes at turnover or when keys are lost. The carrier's master lock on the panel belongs to the Postal Service, and only they can service it.
+**What areas do you cover?**
+Tampa and about thirty minutes around downtown, including Ybor City, Downtown, Seminole Heights, South Tampa, Westshore, Brandon, Riverview, Temple Terrace and nearby.
 
-### What you get
+**When are you open?**
+Monday to Friday, 8 AM to 5 PM, by appointment.
 
-Rekeyed on site, usually in one visit, with new keys issued in a counted set and the date, the door and the number of keys recorded. Residential rekeys are on the residential locksmith page.
+**Do you come to me?**
+Yes. We are mobile, so the work happens at your home or building.
 
-### Questions and answers
+**Can you fix a door that will not close or lock?**
+Yes. Most of these come down to the closer, the hinges, or the metal plate on the frame being out of line. We check the door first so the fix lasts.
 
-**What is the difference between rekeying and replacing a lock?** Rekeying changes the pins inside the lock so the old keys stop working and the hardware stays. Replacing swaps the lock itself, for worn or damaged hardware or an upgrade. Rekeying is cheaper and is usually the right answer when the hardware is sound.
+**Do you set up key fobs, card readers and intercoms?**
+Yes. We set up and look after key fob and card entry for buildings, including UniFi Access, ButterflyMX video intercoms and CDVI Atrium.
 
-**Should I rekey when a tenant moves out or when I take over a building?** Yes, and it is the standard recommendation. You cannot know how many copies of the old keys exist, and a rekey makes every one of them useless for far less than replacing hardware. In a master keyed building the rekey should go through the locksmith who keeps the building's key records, so the suite stays on the master.
+**Can you make extra keys or match my other keys?**
+Yes, we cut keys for the homes and buildings we work on. We can often set your locks so one key opens them all, when the locks take the same kind of key.
 
-**Can all the doors in my business work on one key?** Usually yes. Keying locks alike means pinning every cylinder to the same key, and it works as long as the locks share a keyway or can be fitted with cylinders that do. Where a building has a mix of lock brands, some cylinders may need to be swapped. Often the better setup is a small master key system: staff keys that open only the doors each person needs, and one key for the owner that opens everything.
+**Are you insured?**
+Yes. A certificate of insurance and a W-9 are available on request. Ask in your message and we will send them.
 
-**Does stamping Do Not Duplicate on a key stop it from being copied?** No. The stamp is a request, not a control. If the key blank is sold on the open market, anyone with a key machine or a self service kiosk can copy it. Real key control comes from a written key plan with counted keys, and from a restricted keyway where the blanks are not sold openly. Ask before your next rekey; that is the cheapest time to change how your keys are controlled.
 
-**How long does a rekey take?** A few cylinders are done in under an hour on site, keys included. A whole floor or building is planned and can be done in stages so nobody is locked out during the day.
-
-
-## Tenant turnover lock changes in Tampa
-
-URL: https://prioritylocks.com/tenant-turnover
-
-When a tenant moves out, the suite should be rekeyed before the next tenant gets keys, and the work should go through the building's locksmith so the suite stays on your master key. Priority Lock and Security handles turnover rekeys for apartment communities, office buildings and mixed-use properties across Tampa, usually the same week.
-
-### What should happen to the locks when a tenant moves out?
-
-The suite gets rekeyed, not just the keys collected. You cannot know how many copies the outgoing tenant made, and a rekey makes every one of them useless for far less than new hardware. Rekeying changes the pins inside the existing locks so the old keys stop working; the levers and deadbolts stay on the door. We rekey the entry, any interior locks the tenant controlled, and the mailbox compartment if the building has private cluster boxes, then issue a counted set of new keys and record the date, the door and the number of keys.
-
-### Why the building's locksmith should do it, not the tenant's
-
-In a master keyed building, every suite lock is pinned to work with both its own key and the building master. When an outgoing or incoming tenant hires their own locksmith, that suite usually falls off the master key, and nobody finds out until maintenance or the fire department needs to get in. Handling every turnover through one vendor keeps the master working, keeps the key records accurate, and gives you a dated record of when the suite was rekeyed and how many keys were issued. The lease decides who pays; who does the work matters more than most people expect.
-
-### What a turnover visit covers
-
-  - Entry lock and deadbolt rekeyed to a new change key, kept on the building master.
-
-  - Interior locks the tenant controlled, and the mailbox lock, on the same visit.
-
-  - Worn hardware flagged, and replaced if you want it done while we are there: a drooping lever, a deadbolt that stops short, a closer that slams.
-
-  - A counted key set and a record of what was done, for your file and the new tenant's.
-
-### Buildings with no key records
-
-Most managers inherit a building with no key records, a ring of unlabeled keys, and a few suites somebody else rekeyed years ago. The fix is a door and key survey and a rekey to a written plan, done in stages if needed. That is a master key system , and once it exists every later turnover fits the same plan.
-
-### Questions and answers
-
-**How fast can a turnover be rekeyed?** Usually within the week, and often sooner. Text the building, the suite and the move out date to 813-421-4787 and we schedule it so the suite is ready before the new tenant's keys are handed over.
-
-**Do you rekey apartments as well as offices?** Yes. Apartment communities, office suites, retail bays and mixed-use buildings. The work is the same: rekey the suite inside the building's key system, count the keys, record it.
-
-**Who pays for a turnover rekey?** The lease decides. Many leases make the outgoing tenant responsible for keys not returned and the owner responsible for rekeying between tenants. Whatever the lease says about money, the work itself should go through the building's locksmith so the suite stays on the master key.
-
-**Can the new tenant keep the old keys instead?** They can, but then every copy the previous tenant ever made still opens the door. A rekey is the only way to know the new tenant holds the only keys.
-
-
-## Master key systems and key control in Tampa
-
-URL: https://prioritylocks.com/master-key-systems
-
-A master key system gives every tenant a key that opens only their own door and gives you one key that opens everything, with a written record of who holds what. Priority Lock and Security designs, installs and maintains master key systems for multi-tenant buildings, office complexes and apartment communities across Tampa.
-
-### What a master key system is
-
-A master key system is a planned set of locks where each door has its own key and a master key opens all of them. Each tenant or department key opens only its own door. The master opens every door in the group, and larger properties add levels: a master for each floor or building and a grand master above those. The system is designed on paper first, as a keying schedule, so it has room to grow without repinning the whole building later. The records are what make it work over time, and we keep those records for the buildings we service.
-
-### Does my building need one?
-
-Probably, if you have multiple tenants or departments, if maintenance and management carry a ring of keys, or if you need reliable entry to every space in an emergency. A building running on keyed alike locks and a drawer of spares works until the first lost key, and then every door has to be treated as exposed. A master key system turns that into a smaller job: rekey the one door, issue one key, update the record.
-
-### Getting control of a building with no key records
-
-Start with a survey of the doors and an honest list of who holds keys today. We walk the building, record each door with its hardware and keyway, test which existing keys open what, and note anything worn or not latching. From that we lay out a keying plan: which doors group together, who needs which level of key, and whether to stay on the current keyway or move to one that is harder to copy. Then the building is rekeyed to the new plan, in stages if needed, with keys issued against a signed record. This situation is normal, especially in older multi-tenant buildings in Ybor City and downtown Tampa that have passed through several owners and managers. It is fixable, and once fixed it stays fixed if the records are kept.
-
-### We lost the master key
-
-Treat every lock under that master as exposed and plan a rekey of the system. A lost master is different from a lost suite key, because it opens every door in its group. The work can be staged: exterior doors and sensitive rooms first, then the rest, so the building keeps operating while the change is made. Tenant keys change too, because each lock is pinned to both its own key and the master, so tenants need notice and new keys.
-
-### Key control
-
-Key control is the habit that keeps a master key system honest: every key that goes out is written down, keys come back at turnover, copies come from one place, and the records are kept current. Stamping Do Not Duplicate on a key is a request, not a control; if the blank is sold openly, anyone with a key machine can copy it. Where copies have to be impossible without you, the answer is a restricted keyway, where blanks are not sold on the open market. Ask before the next rekey; that is the cheapest time to change keyways.
-
-### Questions and answers
-
-**What is a master key system, and does my building need one?** A master key system is a planned set of locks where each door has its own key and a master key opens all of them. Your building likely needs one if you have multiple tenants or departments, if maintenance and management carry a ring of keys, or if you need reliable entry to every space in an emergency. It is designed on paper first so it has room to grow.
-
-**How do I keep control of who has keys?** A master key system with a key log: tenants get their own key, you keep one that opens everything, and every key that goes out is written down and comes back at turnover. For copies to be impossible without you, the building moves to a restricted keyway, which is easiest to do at a rekey.
-
-**Can a master key system be added to my existing locks?** Often, yes. If the existing locks share a keyway, or can be fitted with cylinders that do, they are repinned to the new keying schedule without changing the hardware on the doors. Worn locks are replaced in the same pass.
-
-**What happens when a tenant moves out of a master keyed building?** The suite is rekeyed to a new change key and stays on the master, new keys are issued in a counted set, and the record is updated. If the tenant's own locksmith rekeys it instead, the suite usually drops off the master and nobody finds out until somebody needs to get in.
-
-**What is a restricted key?** A restricted key is a key that cannot be copied at a hardware store, a kiosk or another locksmith shop, because the blanks are not sold on the open market and copies are cut only for people the owner has authorized in writing. It is the practical foundation of key control for multi-tenant and commercial buildings, and it can be built into a master key system.
-
-
-## Residential locksmith in Tampa: rekeys, lock changes and deadbolts
-
-URL: https://prioritylocks.com/residential-locksmith
-
-Priority Lock and Security is a commercial locksmith first, and we rekey and change locks for homeowners in the Tampa area too. New house, lost keys, a roommate or a contractor who still has a key: we rekey every exterior door to one new key on site, replace worn locks and deadbolts, and cut the copies you need.
-
-### Just moved in? Rekey.
-
-You cannot know how many keys to your new house are out there: the previous owners, their family, the cleaner, the dog walker, the contractor who finished the kitchen. A rekey changes the pins inside your existing locks so the old keys stop working and the locks stay on the door. Every exterior door can be put on one key, and it is done in one visit, with the copies cut on the spot.
-
-### Lost keys, a breakup, a roommate moving out
-
-Same answer: rekey the doors that key opened. Getting a key back does not tell you whether it was copied. If the hardware is in good shape, rekeying is cheaper than new locks and the door looks exactly the same afterward.
-
-### Lock changes and deadbolts
-
-When a knob is loose, a deadbolt stops short, or a lock is simply worn out, we replace it with a quality lock keyed to the rest of the house. A deadbolt is only locked when the bolt is thrown all the way out; if your key stops short or grinds, or you have to pull the door toward you to turn it, the strike or the frame needs correcting, and we fix that at the same time. We also add deadbolts to doors that never had one.
-
-### Landlords and rentals
-
-If you rent out a house or a few units, we rekey at every turnover so the new tenant holds the only keys, and we can put your rentals on a small master key system so one key of yours opens all of them while each tenant's key opens only their own door. See tenant turnover and master key systems .
-
-### What we do not do at homes
-
-Car keys, car lockouts and safes. We will point you to somebody good who does those. We are a scheduled service company, not a 24 hour emergency line: text a photo of the door to 813-421-4787 and you get an answer and a time the same day during business hours. We work Monday to Friday, 8 AM to 5 PM, with no evening, weekend or holiday calls.
-
-### Questions and answers
-
-**How much does it cost to rekey a house?** Residential lock work is $125 the first hour, the trip included, then $100 an hour, and key copies are $3 each. Most houses are done in one visit. Text a photo of your doors to 813-421-4787 and you get a price before anyone is scheduled.
-
-**Should I rekey or replace the locks on a new house?** Rekey, if the locks are in good condition: the old keys stop working and the hardware stays. Replace a lock only when it is worn, loose or the wrong kind for the door. Many houses need a rekey on most doors and a new deadbolt on one.
-
-**Can all my doors work on one key?** Usually, yes. Locks of the same brand or keyway are pinned alike so one key opens the front door, the back door and the garage entry. Where the locks are a mix of brands, one or two may need a new cylinder or a new lock.
-
-**Do you do house lockouts?** We are a scheduled service company rather than an emergency lockout line, so during business hours text 813-421-4787 and we will tell you plainly what we can do and when. We do not do car lockouts.
-
-**Do you serve my neighborhood?** We work across Tampa and about thirty minutes around it: Ybor City, Seminole Heights, Tampa Heights, Hyde Park, South Tampa, West Tampa, Westshore, Temple Terrace, Town 'N' Country, Carrollwood, Citrus Park, Brandon, Riverview and Lutz. If you are a little outside that, ask.
-
-
-## Commercial locksmith for property managers and building owners in Tampa
-
-URL: https://prioritylocks.com/property-managers
-
-Priority Lock and Security looks after the doors, locks and keys in commercial and multi-tenant buildings within about thirty minutes of downtown Tampa, with most of our work in Ybor City.
-
-### Who handles door and lock problems for commercial buildings in Tampa?
-
-We do, and it is the main thing we do. Priority Lock and Security has worked on commercial buildings in Tampa since June 2021: door closers, exit devices and panic bars, commercial levers and mortise locks, storefront door hardware, rekeying, master key systems and key control, and mailbox locks. A property manager needs more than a repair. You need a vendor who answers, shows up when they said they would, explains what they found in plain words, and leaves a record you can forward to an owner or a tenant. One number covers every building you manage in our service area, so you are not explaining your building again on each request.
-
-### What should happen to the locks when a tenant moves out?
-
-The suite should be rekeyed before the next tenant gets keys, and the work should go through the building's locksmith, not the tenant's. Rekeying changes the pins inside the existing locks so the old keys stop working, and the hardware stays in place. In a master keyed building, each suite lock is pinned to both its own key and the building master. When a tenant brings in their own locksmith, that suite usually drops off the master, and you find out when maintenance cannot get in. We rekey turnovers inside your existing key system, issue a counted set of keys, and record the date, the door and the number of keys. The mailbox lock can be changed on the same visit. More on the tenant turnover page.
-
-### How do I get control of the keys in a building I manage?
-
-Start with a door and key survey, then rekey the building to a written plan. Most managers inherit a building with no key records, a ring of unlabeled keys, and a few suites that someone else rekeyed years ago. We walk the building, record every door with its hardware and keyway, and test which keys open what. From that we design a master key system : each tenant key opens only its own suite, and your master opens everything. Then we keep the records, so every later change fits the same plan.
-
-### Why do tenants keep complaining about the same doors?
-
-Because the symptom got fixed and the cause did not. The usual complaints are a door that slams, a door that will not latch, a panic bar that sticks, a storefront door that drags on the threshold, or a loose lever. They are usually connected. A sagging door makes a latch miss its strike, someone turns the closer up to force it shut, and now the door slams and is hard to open. We start with the door itself, its hinges or pivots, alignment, latch and strike, then the closer . We repair or replace hardware with the correct grade for that door's traffic. On fire exit doors, we get the hardware closing, latching and opening freely. We do not inspect or certify fire doors, and we do not replace doors or frames.
-
-### What do I get after the work is done?
-
-A plain written description of what we found and what we did, for the owner, the tenant and your own files. Over time we build a record of your building: its doors, the hardware on each one, the key system, and what has been repaired or rekeyed. That record is what prevents surprises. When a door acts up again, we already know what is on it and what parts it takes. When a tenant leaves, the key records are already current. If we see something on site that will need attention soon, we tell you then, so it can be planned instead of becoming an urgent call.
-
-### Vendor paperwork
-
-We are insured and can provide a certificate of insurance for your vendor file. Florida does not license locksmiths at the state level, and Hillsborough County stopped issuing and monitoring its locksmith licenses on July 1, 2025, so no locksmith in the county can honestly show you a current license; a certificate of insurance and references from buildings like yours are the credentials worth asking for.
-
-### Getting started
-
-Text 813-421-4787 and tell us what the door is doing, which building it is in, and who to contact on site. A photo of the hardware is welcome. Our hours are Monday to Friday, 8 AM to 5 PM.
-
-### Questions and answers
-
-**Do you work with property managers?** Yes. Property managers and building owners are the core of our work. One number covers every building you manage in our service area, the work is scheduled around your tenants, and we keep records of your doors, hardware and keys so a turnover does not break your master key.
-
-**Can you provide a certificate of insurance?** Yes. Priority Lock and Security carries general liability insurance and can provide a certificate of insurance for your vendor file.
-
-**Do you handle several properties under one account?** Yes. Managers and facilities teams handling doors across several properties get one number, one point of contact and one set of records, with bids and scheduled work welcome.
-
-**What should I ask a locksmith for now that Hillsborough County no longer licenses them?** A current certificate of insurance, references from buildings like yours, and a straight answer about what they do and do not do. Florida has no state locksmith license and the county program ended July 1, 2025, so a license number is no longer a credential anyone can check.
-
-**Do you do after hours work for buildings?** No. Our hours are Monday to Friday, 8 AM to 5 PM, and we are closed weekends and holidays. If a door will not secure at the end of the day, text us what is happening and we will tell you plainly what we can do and when.
-
-
-## About Priority Lock and Security
-
-URL: https://prioritylocks.com/about
-
-Priority Lock and Security LLC is a locksmith company in Tampa, Florida, founded in June 2021 and owner operated.
-
-### The company in plain words
-
-Priority Lock and Security LLC is a Tampa locksmith company that does both commercial and residential lock work, with commercial first. It was founded in June 2021. It is owner operated; the owner spent about five years before that working on the doors and security of Tampa commercial buildings, so those are the doors he knows. The company is insured and can provide a certificate of insurance. There is no walk-in shop; the work happens at your building or your home.
-
-  FoundedJune 2021, Tampa, Florida
-
-  Owner operated
-
-  InsuredGeneral liability. Certificate of insurance on request
-
-  HoursMonday to Friday, 8 AM to 5 PM
-
-  Reach usText 813-421-4787. steven@prioritylocks.com
-
-  WhereTampa and about 30 minutes around it, led by Ybor City
-
-### What we do
-
-Commercial door hardware: lever locks, mortise locks and deadbolts , panic bars and exit devices including fire exit door hardware, door closers , aluminum storefront door hardware , rekeying and lock changes , tenant turnover , master key systems and key control , mailbox locks, and door hardware repair on hollow metal and aluminum doors. For homeowners and landlords: rekeys, lock changes and deadbolts . Keys are cut for the buildings and homes we service.
-
-### What we do not do
-
-Car keys, car lockouts, safes, gate motors, door and frame replacement, and fire door inspection or certification. We say so up front, and we will point you to somebody good for those.
-
-### Who we work for
-
-Property managers, building owners, office managers and facilities teams, mostly in older multi-tenant buildings in and around Ybor City, and offices, storefronts, restaurants, churches, schools and apartment communities across Tampa. Homeowners and landlords too. The people who keep recommending us are property managers, and the reason is not a slogan: we answer, we show up when we said we would, we explain what we found in plain words, and we keep records of every building's doors, hardware and keys so the next request does not start from zero.
-
-### How we work
-
-Text first. A photo of the door hardware with a sentence about what it is doing usually tells us what the part is and what the fix takes, so the first visit carries the right parts. You get a price before anyone is scheduled, and an estimate is a ceiling. The work is scheduled around your tenants and your business hours. When it is done you get a plain description of what we found and what we did.
-
-### About licensing in Hillsborough County
-
-Florida does not license locksmiths at the state level. Hillsborough County stopped issuing, monitoring and registering locksmith licenses on July 1, 2025, after the state preempted local occupational licensing. So we do not advertise a license number, and a company that still does is citing a program that no longer runs. What we can show a property manager is a current certificate of insurance and references from buildings like theirs.
-
-
-## Tampa service area
-
-URL: https://prioritylocks.com/service-area
-
-Priority Lock and Security is a mobile locksmith based in Tampa, Florida. We work across Tampa and about thirty minutes around downtown, with Ybor City first.
-
-### Inside the city of Tampa
-
+## Where we work
 - Ybor City
 - Downtown Tampa
 - Channel District
@@ -544,9 +441,6 @@ Priority Lock and Security is a mobile locksmith based in Tampa, Florida. We wor
 - Westshore
 - Davis Islands
 - Harbour Island
-
-### Around Tampa, in Hillsborough County
-
 - Temple Terrace
 - Town 'N' Country
 - Carrollwood
@@ -555,117 +449,19 @@ Priority Lock and Security is a mobile locksmith based in Tampa, Florida. We wor
 - Riverview
 - Lutz
 
-### Ybor City first
+## Reviews (word for word)
+5.0 from 21 reviews on Angi (HomeAdvisor): https://www.homeadvisor.com/rated.PriorityLockandSecurity.116874432.html
 
-Most of our work is in and around Ybor City: older multi-tenant buildings, offices, restaurants and storefronts along and off 7th Avenue, for the property managers and owners who keep them running. A locksmith who already knows the building saves you the walk-through every time, which is why we keep records of the doors, hardware and keys of every building we service.
+> "Great job." (from Erin M., November 2024, Angi (HomeAdvisor))
+> "Fast response, fast turn around time." (from Julie S., October 2022, Angi (HomeAdvisor), Commercial Locksmith Service)
+> "Steve did a great job inserting a new deadbolt lock in my home!" (from Alina T., July 2022, Thumbtack)
+> "Steven is friendly, reliable and easy to work with." (from Beth M., May 2022, Thumbtack)
+> "Steven did an amazing job with our smart lock/hub installation" (from Sheryl B., May 2022, Thumbtack)
+> "Very nice representative. Knowledgeable and helpful. Highly recommend." (from Carol A., March 2022, Angi (HomeAdvisor))
+> "Steven was so helpful and courteous. I will refer him to my friends" (from Paula B., February 2022, Angi (HomeAdvisor))
+> "Punctual, friendly, professional and great price! Definitely would recommend!" (from Rachal L., February 2022, Angi (HomeAdvisor))
+> "They went above and beyond to help find out what is wrong with my door lock and fixing it." (from Francesco F., January 2022, Thumbtack, Lock Installation and Repair)
+> "Prompt & Efficient" (from Brian B., November 2021, Angi (HomeAdvisor))
+> "Can't say enough about Steve; the quality of his work and fair price." (from Ed G., October 2021, Angi (HomeAdvisor))
 
-### Just outside the list
-
-If your property is a little outside these areas and you manage other properties inside them, ask. We would rather look after all of one customer's doors than draw a hard line on a map. Text a photo of the door to 813-421-4787 with the address and we will tell you plainly whether we can get there and when.
-
-
-## Questions and answers, the full list
-
-URL: https://prioritylocks.com/faq
-
-### Working with us
-
-**Who does commercial locksmith work in Tampa?** Priority Lock and Security is a locksmith company based in Tampa, Florida, in business since June 2021 and owner operated. Commercial door hardware is the main work: door closers, exit devices and panic bars, commercial levers and mortise locks, storefront door hardware, rekeying, tenant turnover lock changes, master key systems and key control. We also rekey and change locks for homeowners. We do not work on cars or safes. Most of our customers are property managers, building owners and business owners with commercial and multi-tenant buildings in Ybor City, downtown Tampa and the surrounding area, within about thirty minutes of downtown. Text 813-421-4787.
-
-**Do you work on houses, or only commercial buildings?** Both. Commercial door hardware is the main work: office suites, storefronts, multi-tenant buildings and apartment communities. We also rekey and change locks for homeowners and landlords. We do not do car keys, car lockouts or safes, and we will point you to somebody good who does.
-
-**What areas do you serve?** Tampa and about thirty minutes around downtown. Ybor City is where we do the most work, followed by downtown Tampa, the Channel District, Tampa Heights, Seminole Heights, Hyde Park, South Tampa, West Tampa, Westshore, Temple Terrace, Town 'N' Country, Carrollwood, Citrus Park, Brandon, Riverview and Lutz. If your building is a little outside that area and you manage other properties inside it, ask. We would rather look after all of one customer's doors than draw a hard line on a map.
-
-**What hours are you open, and do you handle lockouts?** Monday to Friday, 8 AM to 5 PM. We are a scheduled service company, not a 24 hour emergency lockout service, and we are closed weekends and holidays. For customers whose buildings we already service, we help with business lockouts during business hours, because we already know the doors and the keys. We do not do car lockouts. If a lock or key problem is keeping a door from securing at the end of the day, text us what is happening and we will tell you plainly what we can do and when.
-
-**How do I get a job started, and what do you need from me?** Text 813-421-4787 and tell us what the door is doing. The most useful things you can give us are the building location, which door it is, what you are seeing (it slams, it will not latch, the key will not turn, the bar sticks), and who to contact on site. A photo of the hardware by text helps a great deal, because it often lets us identify the lock or closer and bring the right parts on the first visit. From there we tell you what we think is going on, give you a price, and schedule the work. When the job is done you get a plain description of what we found and what we did.
-
-**Are you licensed and insured?** Insured, yes: Priority Lock and Security carries general liability insurance and can provide a certificate of insurance. Licensed, no, and neither is anyone else in the county: Florida does not license locksmiths at the state level, and Hillsborough County stopped issuing, monitoring and registering its locksmith licenses on July 1, 2025, after the state preempted local occupational licensing. Any company still advertising a county locksmith license number is citing a program that no longer runs. What is worth asking a vendor for instead is a certificate of insurance and references from buildings like yours.
-
-**How do you charge, and what does it cost?** Plain hourly rates, and the first hour on site is the visit. Starting at: remote support as low as $50 an hour, when we can settle a problem with you by phone, text or video instead of a visit; residential lock work $125 the first hour, the trip included, then $100 an hour; commercial lock work $125 an hour; key copies $3 each. We do not take after hours work. Labor is billed in quarter hours after the first hour. Real hardware, such as a lock, a closer or an exit device, is quoted as a part, and small consumables like pins, springs and screws are included. An estimate is a ceiling: the invoice does not go above it unless the scope changes and you agree first. Text a photo of the door and you get a price before anyone is scheduled.
-
-
-### Door closers
-
-**Why does my door slam?** A door slams when the door closer has lost control of its closing speed. A closer is a spring that shuts the door and a sealed hydraulic cylinder that slows it down. Two valves set the speed: one for the main swing and one for the last few inches before the latch. If a valve has been opened too far, the door slams and the valve can be reset. If the closer has leaked its fluid, no adjustment will bring it back and the closer needs to be replaced. Wind and air pressure from the building's air conditioning can also push a door shut hard, which is common on exterior doors in Tampa. A slamming door is hard on the frame, the glass, the hinges and the lock, so it is worth fixing before it breaks something else.
-
-**Why won't my door close and latch all the way on its own?** Usually something is resisting the door in the last few inches, or the closer does not have enough force left to finish the job. The common causes are a closer with its latch speed set too slow or its spring set too light, a latch that is hitting the strike plate instead of dropping into it, sagging hinges or worn pivots that let the door rub the frame, new weatherstripping that is too tight, and air pressure inside the building holding the door open. We check the door first and the closer second, because a stronger closer on a door that is binding only hides the problem and makes the door harder to open. A door that does not latch is an unlocked door, even when the lock is locked.
-
-**There is oil on my door closer or dripping down the door. Can it be fixed?** No. A closer that is leaking oil has a failed seal, and it has to be replaced. The oil is the hydraulic fluid that controls the door's speed. Once it is leaking out, the door will close faster and faster until it slams, and adjusting the valves will not help for long. When we replace a closer we match it to the door: the size and weight of the door, whether it is an interior or exterior opening, how the old closer was mounted, and how much traffic the door sees. A closer that is too light for the door will not latch it, and one that is too heavy makes the door hard to open. We also clean up the oil, because it stains the door and makes the floor slick.
-
-**Why is my door so hard to open?** Most often the closer spring is set stronger than the door needs, or the door itself is binding. Someone may have turned the spring power up to force a door to latch, which treats the symptom and makes the door heavy for everyone who uses it. Other causes are a backcheck setting that starts resisting too early in the swing, hinges or pivots that are worn or dry, a door rubbing the frame or the threshold, and air pressure in the building working against the door. Accessibility rules also limit how much force a door can take to open, so a heavy door is more than an annoyance. We find what is actually fighting the door, fix that, and then set the closer to the lightest setting that still closes and latches the door reliably.
-
-
-### Exit devices and panic bars
-
-**Why won't my panic bar latch?** A panic bar that will not latch is almost always a door alignment problem, a strike problem, or a bar that has been left dogged. If the door has sagged, the latch hits the strike instead of landing behind it. If the strike on the frame is loose or has shifted, the latch has nothing solid to catch. If the bar has been dogged, held in the pushed-in position with a hex key or a cylinder, the latch stays pulled back on purpose and the door swings freely. On doors with vertical rods, a rod that is out of adjustment will keep the top or bottom latch from catching. A weak or slow door closer can also leave the door resting against the latch without ever seating it. We check all of these in order, because more than one is often involved.
-
-**Why does my panic bar stick, drag, or not pull the latch back all the way?** A bar that sticks or does not fully retract the latch usually has worn or broken parts inside, loose mounting, or a door that is pressing against the latch. Exit devices take a lot of abuse: carts, shoulders, kicks, and years of daily traffic. Springs break, internal linkages wear, end caps get knocked loose, and mounting screws back out so the whole device shifts on the door. On vertical rod devices, bent or misadjusted rods drag and bind. Sometimes the device is fine and the door is warped or out of alignment, which puts pressure on the latch so the bar has to be hit hard to release it. An exit device is life safety hardware. It has to open with one push every time, so a sticking bar should be repaired or replaced, not lived with.
-
-**What is dogging, and how do I keep a panic bar door unlocked during business hours?** Dogging is the feature that holds the panic bar in and the latch pulled back, so the door works as a push and pull door during business hours. On most devices you push the bar in and turn a hex key (or a regular key, on cylinder dogging models) to hold it. Undo it at closing time and the door latches and locks again. If a door keeps turning up unlocked in the morning, check whether someone left it dogged. One important exception: exit devices on fire-rated doors do not have mechanical dogging, because a fire door has to latch every time it closes. If you need that kind of door unlocked during the day, the outside lever or trim is what gets unlocked, and the latch still catches. We can tell you which type you have.
-
-**Can you repair the hardware on a fire exit door?** Yes. We repair and replace the closers, exit devices, latches and locks on fire exit doors so the door closes on its own, latches every time, and opens freely from the inside. Those are the basic things that hardware has to do, and they are the things that usually fail: a closer that no longer shuts the door, a latch that does not catch, a bar that sticks, or a door that someone has propped or wedged open. Replacement hardware on a fire-rated door has to be rated for that use, and we select it accordingly. To be clear about what we do not do: we do not inspect or certify fire door assemblies, and we do not replace doors or frames. We fix the hardware so it functions the way it was meant to.
-
-
-### Locks and levers
-
-**What is the difference between grade 1 and grade 2 hardware?** Grade 1 is the heaviest duty commercial rating and grade 2 is a step below it, built for lighter commercial use. The grades come from ANSI/BHMA standards, which test locks for how many open and close cycles they survive, how much force and abuse they take, and how the finish holds up. Grade 1 belongs on doors that see heavy traffic or rough treatment: main entries, common area doors, public restrooms, stairwells, back doors that get hit with carts. Grade 2 is a sound choice for office suite entries and interior doors with normal traffic. Grade 3 is residential hardware and does not belong on a commercial door. Most of the failed levers we see on busy doors are the wrong grade for the door they were put on, not defective locks.
-
-**Why is my door lever loose, drooping, or wobbly?** A loose lever usually means the mounting screws that clamp the lock through the door have backed out. A drooping lever means the spring that holds the lever level has worn out or broken. On a commercial lever lock, the two sides are bolted to each other through the door, and daily use works those bolts loose over time. Caught early, the lock can be taken apart, checked, and properly tightened. Left alone, the lock shifts in the door, the latch stops lining up, internal parts wear, and eventually the lever spins free or comes off in someone's hand. A sagging lever is a worn return spring, often in a light duty lock on a busy door. In that case replacement with the correct grade of lock is usually the better repair.
-
-**What is a mortise lock, and can it be repaired?** A mortise lock is a heavy lock body that sits in a pocket cut into the edge of the door, with the lever, the cylinder and often a deadbolt all working through that one case. Yes, most can be repaired. Mortise locks are built to be serviced: the case can be opened, cleaned, and rebuilt with new springs and parts, and the key cylinder threads in and out separately, so rekeying does not disturb the lock body. They are common in older commercial buildings, which Ybor City and downtown Tampa have plenty of. The catch is that the pocket in the door is cut for a specific size of lock body. When a mortise lock is past repair, the replacement has to match that pocket and the existing trim holes, so identifying the lock correctly matters before any parts are ordered.
-
-**Why is my key hard to turn, or why does it stick in the lock?** The usual causes are a worn key, a worn or dirty cylinder, or a bolt that is binding against the frame. Here is a useful test: open the door and try the key with the door open. If it turns freely, the lock is fine and the door is out of alignment, so the bolt or latch is rubbing the strike. If it is still stiff with the door open, the problem is in the key or the cylinder. Keys that are copies of copies drift out of spec, and a fresh key cut from the original code often fixes it. Cylinders also wear and collect grit, especially on exterior doors. Avoid spraying oil into the keyway, because it holds dirt and makes things worse over time. A key that is getting harder to turn is a key that will eventually break off in the lock.
-
-**Is my deadbolt actually locked?** Only if the bolt is thrown all the way out. A bolt that stops halfway into the frame has almost nothing holding it and can be forced. If your key stops short or grinds, or you have to pull the door toward you to turn it, the frame or the strike needs correcting. That is a quick fix and it is the difference between a locked door and a door that looks locked.
-
-**Do you work on mailbox locks?** Yes, for apartment and office buildings. We replace and rekey the tenant compartment locks on privately owned cluster mailboxes at turnover or when keys are lost. The carrier's master lock on the panel belongs to the Postal Service, and only they can service it.
-
-
-### Storefront doors (aluminum and glass)
-
-**Why won't my glass storefront door lock?** On an aluminum and glass storefront door, the usual cause is that the door has sagged and the bolt no longer lines up with its opening in the frame or the other door. Most of these doors use a narrow lock in the door's edge with a hook shaped or swinging bolt that pivots out when you turn the key. When the pivots or hinges wear, the door drops a fraction of an inch and the bolt hits metal. On a pair of doors, the bolt locks into the second door, so that door's top and bottom bolts have to be engaged or the pair will pull open even when locked. Less often, the lock body itself has broken inside. It is a common problem on busy storefronts in Tampa, and the fix starts with getting the door hanging correctly again.
-
-**The key cylinder on my storefront door is loose or spins. Is that a problem?** Yes, and it should be fixed soon. The key cylinder on a storefront door threads into the lock body and is held in place by a small set screw in the edge of the door. When that screw backs out, the cylinder loosens, turns with the key, and stops operating the bolt. You can end up with a door that will not lock, or one that will not unlock. It is also a security problem, because a loose cylinder can be twisted out of the door by hand. The repair involves resetting the cylinder to the right depth so its cam lines up with the lock, securing the set screw, and checking that the trim ring around the cylinder is tight and not easy to grip with a tool.
-
-**Why does my storefront door drag on the threshold or rub the frame?** The door has dropped, and on a storefront door that almost always means worn or loose pivots. Most aluminum glass doors hang on a top pivot and a bottom pivot, sometimes with one in between, instead of regular hinges. The bottom pivot carries the weight of the door, and with years of traffic it wears, loosens, or its screws pull out of the thin aluminum. The door then sags toward the latch side, scrapes the threshold, rubs the frame at the top corner, and the lock stops lining up. We adjust or replace the pivots, check the closer (which is often hidden in the frame above the door), and reset the door so it swings clear and locks. We repair the hardware. We do not replace doors or frames.
-
-
-### Keys and rekeying
-
-**Can you rekey instead of replacing locks?** Yes, and when the hardware is in good condition, rekeying is usually the right call. Rekeying means we take the lock cylinder apart and change the pins inside so it works with a new key and the old keys no longer turn. The lock, the lever and the door are untouched. It makes sense after tenant turnover, staff changes, lost keys, or buying a building with an unknown key history. Replacing the lock makes sense when the hardware is worn out, is the wrong grade for the door, or a different kind of lock is needed. We look at the hardware before recommending either one. Many commercial buildings in Tampa need some of each: most locks rekeyed, a few worn ones replaced.
-
-**Who should rekey a building after a tenant moves out?** The property manager or owner should control it, using the locksmith who keeps the building's key records. The lease decides who pays, but who does the work matters more than most people expect. In a master keyed building, every suite lock is pinned to work with both its own key and the building master. If an outgoing or incoming tenant hires their own locksmith, that suite usually falls off the master key, and nobody finds out until maintenance or the fire department needs to get in. Handling every turnover rekey through one vendor keeps the master working, keeps the key records accurate, and gives you a dated record of when the suite was rekeyed and how many keys were issued. For property managers in Tampa and Ybor City, tenant turnover rekeys are routine work for us.
-
-**An employee left and did not return their keys. What should I do?** Rekey the locks those keys operated. There is no way to know whether a key was copied, so getting a key back does not fully settle it either. Start with a list of which doors that person's key opened. If it was one or two doors, those cylinders get rekeyed and new keys go to the people who need them. If the person carried a master key, the exposure is wider and the plan needs more thought, because every lock under that master is affected. After that, a departing employee means collecting a key you know is the only one, because copies come from one place and are written down.
-
-**Can all the doors in my business work on one key?** Usually yes. Keying locks alike means pinning every cylinder to the same key, and it works as long as the locks share the same keyway (the shape of the key slot) or can be fitted with cylinders that do. Where a building has a mix of lock brands, some cylinders may need to be swapped so everything accepts one key. Before doing it, think about who should open what. One key for everything is convenient for an owner and a problem if the same key is handed to every employee. Often the better setup is a small master key system: staff keys that open only the doors each person needs, and one key for the owner or manager that opens everything.
-
-**Do you cut keys?** Yes, for the buildings and homes we service: keys cut to the codes on file for your key system, so copies come from one place and get counted. We are not a walk-in key shop, and we do not cut car keys.
-
-
-### Master keys and key control
-
-**What is a master key system, and does my building need one?** A master key system is a planned set of locks where each door has its own key, and a master key opens all of them. Each tenant or department key opens only its own door. The master opens every door in the group, and larger properties can add levels, such as a master for each floor or building and a grand master above those. Your building likely needs one if you have multiple tenants or departments, if maintenance and management carry a ring of keys, or if you need reliable entry to every space in an emergency. The system is designed on paper first, as a keying schedule, so it has room to grow. The records are what make it work over time, and we maintain those records for buildings we service in Tampa.
-
-**What is a restricted key?** A restricted key is a key that cannot be copied at a hardware store, a kiosk, or another locksmith shop, because the key blanks are not sold on the open market. The keyway is protected by a manufacturer's patent or by contract, and blanks are supplied only to authorized dealers. Copies are cut only for people the owner has authorized in writing, and each key is tracked. The result is that you know exactly how many keys exist for your building and who holds them. For a property manager, that changes turnover: when every key issued comes back, you know the suite is secure. Restricted keys are the practical foundation of key control for multi-tenant and commercial buildings, and they can be built into a master key system.
-
-**What is the difference between a restricted key and a high security lock?** Restricted refers to who can copy the key. High security refers to how well the lock resists attack. A restricted key system controls key blanks so keys cannot be duplicated without authorization. A high security lock adds physical protection: resistance to picking, drilling and other forced methods, often tested to a published standard such as UL 437. Many high security cylinders also come with restricted keys, so you get both. If your concern is unknown copies of keys floating around among former tenants and employees, restricted keys address it. If the concern is a determined break-in through the lock itself on an exterior door or a room with valuable contents, high security cylinders are worth discussing.
-
-**Does stamping Do Not Duplicate on a key stop it from being copied?** No. The stamp is a request, not a control. If the key blank is sold on the open market, anyone with a key machine or a self service kiosk can copy it, and many will without looking at what is stamped on it. Real key control comes from a written key plan with counted keys, and from a restricted keyway where blanks are available only to authorized dealers. If you manage a building and your plan for controlling keys depends on the words stamped on them, assume there are more copies out there than your records show. The practical fix is to move to a restricted key at the next rekey, so the cost and disruption are folded into work you were already going to do.
-
-**Nobody knows who has keys to our building. Where do we start?** Start with a survey of the doors and an honest list of who holds keys today. We walk the building, record each door and what hardware and keyway it has, test which existing keys open what, and note anything that is worn or not latching. From that we lay out a keying plan: which doors group together, who needs which level of key, and whether to stay on the current keyway or move to a restricted one. Then the building is rekeyed to the new plan, in stages if needed, with keys issued against a signed record. This situation is normal, especially in older multi-tenant buildings in Ybor City and downtown Tampa that have passed through several owners and managers. It is fixable, and once fixed it stays fixed if the records are kept.
-
-**We lost the master key. What now?** Treat every lock under that master as exposed, and plan a rekey of the system. A lost master is different from a lost suite key, because it opens every door in its group. If the key could be tied to your building (it was on a labeled ring, or lost on site), act sooner. The work can be staged: exterior doors and sensitive rooms first, then the rest, so the building keeps operating while the change is made. Tenant keys also change, because each lock is pinned to both its own key and the master, so tenants need notice and new keys. If your building is still on a key that can be copied anywhere, this is the right time to move to a restricted keyway.
-
-
-### Homes
-
-**Do you rekey houses?** Yes. New house, lost keys, a roommate or a contractor who still has a key: we rekey every exterior door to one new key on site, replace worn locks and deadbolts, and cut the copies you need. See the residential locksmith page. We do not do car keys or safes.
-
-**Should I rekey or replace the locks on a new house?** Rekey, if the locks are in good condition: the old keys stop working and the hardware stays. Replace a lock only when it is worn, loose or the wrong kind for the door. Many houses need a rekey on most doors and a new deadbolt on one.
-
-**Do you do house lockouts?** We are a scheduled service company rather than an emergency lockout line, so during business hours text 813-421-4787 and we will tell you plainly what we can do and when. We do not do car lockouts.
-
-
-Last updated: 2026-11-09
+Pictures on the website marked "Illustration" show the kind of clean work we aim for; they are not photos of our jobs.
