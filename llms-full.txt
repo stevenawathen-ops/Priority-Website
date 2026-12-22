@@ -10,7 +10,6 @@ Last updated December 2026. Every fact here is also on the web pages it links to
 - Price: we give an idea of the price after hearing about the job, before anything is scheduled
 - Who we work for: homes, condos and rentals; offices, storefronts, restaurants and apartment buildings; property managers and building owners
 - Where: Tampa and about 30 minutes around downtown, Ybor City first. Ybor City, Downtown Tampa, Channel District, Tampa Heights, Seminole Heights, Hyde Park, South Tampa, West Tampa, Westshore, Davis Islands, Harbour Island; and Temple Terrace, Town 'N' Country, Carrollwood, Citrus Park, Brandon, Riverview, Lutz
-- Systems: UniFi Access, ButterflyMX video intercoms, CDVI Atrium
 - Reviews: 5.0 from 21 reviews on Angi (HomeAdvisor): https://www.homeadvisor.com/rated.PriorityLockandSecurity.116874432.html
 - Billing: businesses get an invoice by email; certificate of insurance and W-9 on request
 
@@ -48,7 +47,6 @@ Usually, yes. Your locks stay on the door and only the small pins inside and the
 **Do I need to be there?**
 Someone needs to let us in and take the new keys. For a building, the manager can meet us or arrange access ahead of time.
 
-
 ### Lock repair and new locks in Tampa
 Page: https://prioritylocks.com/locks
 
@@ -82,7 +80,6 @@ Yes. We take the broken piece out, check the lock for damage, and cut you a new 
 
 **Do you put in heavy-duty locks for businesses?**
 Yes. Busy business doors need commercial locks built for many uses a day. We match the lock to the door and how it is used.
-
 
 ### Door closer repair and replacement in Tampa
 Page: https://prioritylocks.com/door-closers
@@ -118,7 +115,6 @@ Often, yes. If the closer is not leaking and is the right size for the door, adj
 **Do you fix closers on storefront and restaurant doors?**
 Yes. We work on closers at the top of the door and on the ones hidden in the floor under glass storefront doors.
 
-
 ### Exit door push bar repair (panic bars) in Tampa
 Page: https://prioritylocks.com/panic-bars
 
@@ -153,7 +149,6 @@ Yes. Most push bars can have an outside handle with a key, or a pull, so staff c
 **Can the bar be set so the door stays unlocked during the day?**
 Many push bars can, with a small key. Bars on fire-rated doors are not allowed to be set this way. Send us a photo and we will tell you which kind you have.
 
-
 ### Door hinge repair and door adjustment in Tampa
 Page: https://prioritylocks.com/hinges
 
@@ -186,44 +181,6 @@ Often just longer screws in the top hinge, set into the wall framing. Worn or be
 
 **Can a door close by itself without a closer?**
 Yes. Spring hinges pull a door shut on their own. They suit many apartment and home doors.
-
-
-### Key fobs, card readers and intercoms in Tampa
-Page: https://prioritylocks.com/access-control
-
-We install and look after key fob and card entry (access control) for Tampa buildings: adding or removing fobs, new readers and keypads, doors that will not buzz open, video intercoms and elevator access.
-
-#### What people ask us for
-- More fobs or cards, or adding and removing people
-- A door that will not unlock, or will not lock again
-- New readers or keypads on doors, gates and elevators
-- A video intercom that is down or needs changes
-- Remote help for building managers
-
-#### Systems we work with
-- UniFi Access readers, hubs and door control
-- ButterflyMX video intercoms
-- CDVI Atrium controllers, readers and fobs
-
-#### What we put in
-- Electric door locks
-- Exit buttons and motion sensors that let people out
-- Sensors that report when a door is left open
-- Readers, keypads and the boxes that run them
-
-#### Keys and fobs together
-Most buildings use both: readers on the main doors and keys on the rest. We handle both, so the locks, the closers and the electronic entry all work together. We keep a record of each building's doors, readers and users.
-
-#### Questions people ask
-**Can you add or remove fobs without coming out?**
-On many systems we look after, yes. Send us the names and the building, and we make the change.
-
-**Do you work on systems someone else put in?**
-Often, yes, especially UniFi Access, ButterflyMX and CDVI. Send a photo of the reader and, if you can, the panel that runs it.
-
-**I live in the building. Can I get a new fob from you?**
-Fobs are given out by your building management. Ask them first; they can have us add yours.
-
 
 ## Door problems, explained
 
@@ -348,7 +305,6 @@ Between tenants, the unit keys should change so the last tenant's copies stop wo
 #### What we do
 - New keys for the unit door, and the mailbox if it takes a key
 - Keep the manager key working where your building uses one
-- Remove the old tenant's fobs and set up the new tenant's, on systems we look after
 - Keep a record of which key opens which door, so the next change is quicker
 
 #### How to send a work order
@@ -356,24 +312,6 @@ Email steven@prioritylocks.com with the building address, the unit numbers, how 
 
 #### Good to know
 New keys are the simplest way to show a new tenant that no one else has a key to their home.
-
-### Why did a key fob or card stop working?
-Page: https://prioritylocks.com/key-fob-not-working
-
-When a fob stops opening a door, the first question is whether it is one fob or everyone's. That tells you where the problem is.
-
-#### If it is one fob
-- The fob was turned off in the system, by mistake or after a change in the lease
-- The fob is worn or cracked
-- The person was given the wrong access for that door or time of day
-
-#### If it is everyone's
-- The reader or the box that runs it lost power or its connection
-- The electric lock on the door is not letting go
-- The door is out of line, so the lock cannot release under pressure
-
-#### What to do
-If you live or work in the building, tell your building management first: they control who has access. Managers can send us the building and the door, and on many systems we can look remotely before we come out.
 
 ## Questions and answers
 
@@ -399,7 +337,7 @@ Yes. Tell us you rent and what your landlord said. Many leases need the landlord
 Yes. We work on offices, apartment buildings, storefronts and restaurants, and on homes, condos and rentals.
 
 **Do you work with property managers on more than one building?**
-Yes. We work for property managers, building owners and facilities teams, and we keep a record of each building's doors, locks, keys and readers, so the next request is quicker.
+Yes. We work for property managers, building owners and facilities teams, and we keep a record of each building's doors, locks and keys, so the next request is quicker.
 
 **Can I send a work order by email?**
 Yes. Email it to steven@prioritylocks.com with the building address, which doors or units, and a photo if you have one.
@@ -419,15 +357,11 @@ Yes. We are mobile, so the work happens at your home or building.
 **Can you fix a door that will not close or lock?**
 Yes. Most of these come down to the closer, the hinges, or the metal plate on the frame being out of line. We check the door first so the fix lasts.
 
-**Do you set up key fobs, card readers and intercoms?**
-Yes. We set up and look after key fob and card entry for buildings, including UniFi Access, ButterflyMX video intercoms and CDVI Atrium.
-
 **Can you make extra keys or match my other keys?**
 Yes, we cut keys for the homes and buildings we work on. We can often set your locks so one key opens them all, when the locks take the same kind of key.
 
 **Are you insured?**
 Yes. A certificate of insurance and a W-9 are available on request. Ask in your message and we will send them.
-
 
 ## Where we work
 - Ybor City

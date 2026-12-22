@@ -12,7 +12,8 @@
 /thanks                 /           301
 /thanks.html            /           301
 /about  /about.html  200
-/access-control  /access-control.html  200
+/access-control  /  302
+/access-control.html  /  302
 /accessibility  /accessibility.html  200
 /deadbolt-will-not-lock  /deadbolt-will-not-lock.html  200
 /door-closers  /door-closers.html  200
@@ -22,7 +23,8 @@
 /faq  /faq.html  200
 /help  /help.html  200
 /hinges  /hinges.html  200
-/key-fob-not-working  /key-fob-not-working.html  200
+/key-fob-not-working  /  302
+/key-fob-not-working.html  /  302
 /key-hard-to-turn  /key-hard-to-turn.html  200
 /locks  /locks.html  200
 /new-keys-after-moving-in  /new-keys-after-moving-in.html  200

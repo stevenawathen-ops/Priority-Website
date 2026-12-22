@@ -240,3 +240,16 @@ footer{padding-bottom:28px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{.fabs{display:none}}
 @media(forced-colors:active){.two label:has(input:checked){outline:3px solid Highlight}}
+
+/* fewer words, menus instead (Steve 12-22) */
+@media(max-width:919px){.strip{display:none}}
+.hero .cta{margin-top:26px}
+.home .cards .t small{font-size:17px}
+.home .cards .t b{font-size:22px;line-height:1.12}
+.quotes.one{grid-template-columns:1fr}.quotes.one blockquote p{font-size:1.35rem}
+.more-menus .qa summary,.split .qa summary,#rf .qa summary{font-size:1.1rem}.more-menus .qa summary h2{font-size:1.25rem}
+.qa[open] .qa:not([open])>summary::after{content:"+"}
+.fmenus summary{cursor:pointer;list-style:none;min-height:48px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #1d2742}
+.fmenus summary::-webkit-details-marker{display:none}.fmenus summary::after{content:"+";font-size:24px;color:var(--gold)}.fmenus details[open] summary::after{content:"\2212"}
+.fmenus summary h2{margin:0}
+@media(min-width:720px){.fgrid{grid-template-columns:1.3fr 1.2fr 1.3fr!important}}
