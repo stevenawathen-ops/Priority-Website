@@ -253,3 +253,4 @@ footer{padding-bottom:28px}
 .fmenus summary::-webkit-details-marker{display:none}.fmenus summary::after{content:"+";font-size:24px;color:var(--gold)}.fmenus details[open] summary::after{content:"\2212"}
 .fmenus summary h2{margin:0}
 @media(min-width:720px){.fgrid{grid-template-columns:1.3fr 1.2fr 1.3fr!important}}
+.qa>.in{padding:0 18px 12px}.qa>.in p{padding:0 0 12px}.qa>.in>.qa{margin:0 0 10px}.qa>.in>.qa p{padding:0 18px 14px}.more-menus{margin-bottom:28px}.prose .more-menus .qa summary h2{margin:0}
