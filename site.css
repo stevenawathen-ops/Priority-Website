@@ -31,7 +31,7 @@ h2{font-size:clamp(27px,3.4vw,36px);line-height:1.1;font-weight:900;letter-spaci
 html:not(.tab) .btns .t{display:none}
 main.solo:not([hidden])~footer nav{display:none}
 @media(hover:hover) and (pointer:fine){html:not(.js) .c{display:revert}html:not(.js) .msg.c{display:flex}html:not(.js) .p{display:none}}
-section{margin-top:clamp(38px,5vw,58px)}
+section{margin-top:clamp(38px,5vw,58px)}section.near{margin-top:24px}
 .sides{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,24px);margin-top:18px}
 .side{display:block;background:var(--card);border:2px solid var(--br);border-radius:22px;overflow:hidden;color:#fff;text-decoration:none;box-shadow:0 0 30px rgba(108,99,250,.22)}
 .side strong{display:block;background:linear-gradient(180deg,#7468f5,#3b2a8f);font-size:clamp(23px,3.3vw,36px);font-weight:900;line-height:1.08;letter-spacing:-.02em;text-align:center;padding:16px 8px 18px}
@@ -75,8 +75,8 @@ footer p{margin-top:6px}
 dialog{border:2px solid var(--br);border-radius:24px;background:var(--card);color:#fff;padding:26px 24px;width:min(520px,calc(100vw - 28px));text-align:center}
 dialog::backdrop{background:rgba(5,3,8,.78)}
 dialog h2{margin-bottom:8px}dialog p{color:var(--soft)}
-dialog .addr{color:#fff;font-size:clamp(20px,5.4vw,27px);font-weight:900;margin:16px 0;user-select:all;overflow-wrap:anywhere}
-.btns{display:grid;gap:10px}
+dialog .addr{color:#fff;font-size:clamp(20px,5.4vw,27px);font-weight:900;margin-top:16px;user-select:all;overflow-wrap:anywhere}
+.btns{display:grid;gap:10px;margin-top:16px}
 .btns>*{min-height:62px;border-radius:16px;border:2px solid var(--br);background:var(--row);color:#fff;font-size:22px;font-weight:800;text-decoration:none;display:flex;align-items:center;justify-content:center}
 .btns .main{background:linear-gradient(180deg,#7468f5,#4a3bc4)}
 .btns .x{border-color:transparent;background:none;color:var(--soft)}
